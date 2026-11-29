@@ -1,12 +1,12 @@
-# NanoCloud 机场：2 元起、2 天 5G 试用与客户端指南
+# NanoCloud 机场：2 元起、2 天 5G + 3G 试用与客户端指南
 
 NanoCloud 原1元套餐价格已变为月付 ¥2 起，最高一档 ¥20。四档套餐提供 100–650G 流量，可同时连接 2–10 台设备。仍在寻找1元100G机场的用户可以使用同一运营商的[Phahtom](https://pin.dianping.men/auth/register?code=vyMwqgOF) （节点基本相同）
 
-想先确认自己的线路是否合适，可以通过 AFF 入口领取白羊座 2 天 / 5G 试用。
+想先确认自己的线路是否合适，可以通过 AFF 入口领取白羊座 2 天 / 5G + 3G 试用。
 下面按注册、客户端、节点、测试和排障的顺序整理。
 
 ![最低月付](https://img.shields.io/badge/最低月付-¥2-1f883d)
-![白羊座试用](https://img.shields.io/badge/AFF试用-2天%20%7C%205G-0969da)
+![白羊座试用](https://img.shields.io/badge/AFF试用-2天%20%7C%205G%20%2B%203G-0969da)
 ![每月流量](https://img.shields.io/badge/每月流量-100G--650G-b54708)
 ![同时在线](https://img.shields.io/badge/同时在线-2--10台-8250df)
 
@@ -16,7 +16,7 @@ NanoCloud 原1元套餐价格已变为月付 ¥2 起，最高一档 ¥20。四�
 
 | 入口 | 地址 | 用途 |
 | --- | --- | --- |
-| AFF 注册 | [试用注册](https://edu.yuque.men/auth/register?code=KGPt0kjX) | 白羊座套餐 5GB 流量，2 天试用 |
+| AFF 注册 | [试用注册](https://edu.yuque.men/auth/register?code=KGPt0kjX) | 白羊座 2 天试用，基础 5G + 额外 3G，合计 8G |
 | 备用注册 | [备用入口](https://edge.shimo.men/auth/register?code=KGPt0kjX) | 主入口无法访问时使用 |
 | 普通注册 | [直接注册](https://edu.yuque.men/auth/register) | 不使用邀请码 |
 | Pages 指南 | [NanoCloud 机场介绍](https://nanocloud-release.github.io/NanoCloud/) | 套餐、客户端、教程和排障 |
@@ -24,7 +24,7 @@ NanoCloud 原1元套餐价格已变为月付 ¥2 起，最高一档 ¥20。四�
 | Telegram Bot | [@NanoAir_bot](https://t.me/NanoAir_bot) | 购买、订阅、签到与反馈 |
 
 
-邀请码是 `KGPt0kjX`。通过它注册，推荐者可能收到平台返佣，你会拿到白羊座 2 天 / 5G 试用，套餐价格不变；不想使用邀请码就用普通注册入口，但我不确定是否有试用。
+邀请码是 `KGPt0kjX`。通过它注册可领取白羊座 2 天试用，基础流量 5G，额外 3G，合计 8G。普通注册入口无需邀请码，试用权益以注册后显示为准。
 
 建议先把试用用完再购买，**试用期间购买会直接覆盖剩余的试用时间和流量**。
 安装 NanoCloud 官方客户端并按教程导入证书，可以看到更多节点。以当前记录为例，猎户座开源客户端可导入 27 个节点，官方客户端有 54 个；射手座开源客户端有 58 个，官方客户端有 88 个。不同套餐的订阅内容会变化，数字只作当时参考。官方客户端支持 Android、Windows 和 macOS，使用 Mihomo 内核，这一点与 Clash Verge 相同。奇怪的是写配置的时候拉取的节点不知为何就是不一样
@@ -35,7 +35,7 @@ NanoCloud 原1元套餐价格已变为月付 ¥2 起，最高一档 ¥20。四�
 ## NanoCloud 能提供什么
 
 - 四档套餐，分别提供 100G（100Mbps）、300G（300Mbps）、480G（500Mbps）和 650G（不限速）月流量。
-- 当前节点状态页可见英国、美国、香港、日本、新加坡、阿根廷、马来、台湾和韩国等地区节点，共 92 条，88 条正常、4 条离线（2026 年 11 月 2 日，当前账号可见列表），协议标签包括 VLESS（45 条）、TUIC（26 条）、hysteria（5 条）和 mieru（16 条）；具体节点、标签和状态以控制台实时信息为准。
+- 当前节点状态页可见英国、美国、香港、日本、新加坡、马来西亚、台湾和韩国等地区节点，共 90 条，60 条正常、30 条离线（2026 年 11 月 30 日核对，当前账号可见列表），协议标签包括 VLESS（45 条）、TUIC（26 条）、hysteria（3 条）和 mieru（16 条）；具体节点、标签和状态以控制台实时信息为准。
 - 官方客户端按教程配置即可，不用像 Clash Verge 那样自己维护一套复杂配置。
 - [@NanoAir_bot](https://t.me/NanoAir_bot) 可以购买、获取订阅、每日签到（每月最高 90G）和提交工单。
 - 白羊座及以上套餐另有 Telegram 专用代理。
@@ -66,14 +66,14 @@ NanoCloud 原1元套餐价格已变为月付 ¥2 起，最高一档 ¥20。四�
 
 ![NanoCloud 控制台套餐页](assets/nanocloud-plans.png)
 
-*套餐价格、流量、带宽、设备数和退款规则核对时间为 2026 年 11 月 2 日，来源为官方购买页和常见问题解答。*
+*套餐价格、流量、带宽、设备数和退款规则核对时间为 2026 年 11 月 30 日，来源为官方购买页和常见问题解答。*
 
-| 套餐 | 月付 | 流量 | 带宽 | 设备 | 适合 |
+| 套餐 | 月付 | 基础流量 + 签到加量 | 带宽 | 设备 | 适合 |
 | --- | ---: | ---: | ---: | ---: | --- |
-| 猎户座 | ¥2 | 100G | 100Mbps | 2 台 | 临时或备用；不保证速率/可用性，无售后、无退款 |
-| 白羊座 | ¥10 | 300G | 300Mbps | 5 台 | 日常主力，也是试用对应套餐，不支持退款 |
-| 双鱼座 | ¥15 | 480G | 500Mbps | 8 台 | 多设备和较高流量需求，不支持退款 |
-| 射手座 | ¥20 | 650G | 不限速 | 10 台 | 家庭共享与重度使用，不支持退款 |
+| 猎户座 | ¥2 | 100G + 最高 90G（合计最高 190G） | 100Mbps | 2 台 | 临时或备用；不保证速率/可用性，无售后、无退款 |
+| 白羊座 | ¥10 | 300G + 最高 90G（合计最高 390G） | 300Mbps | 5 台 | 日常主力，也是试用对应套餐，不支持退款 |
+| 双鱼座 | ¥15 | 480G + 最高 90G（合计最高 570G） | 500Mbps | 8 台 | 多设备和较高流量需求，不支持退款 |
+| 射手座 | ¥20 | 650G + 最高 90G（合计最高 740G） | 不限速 | 10 台 | 家庭共享与重度使用，不支持退款 |
 
 ### 优惠码适用说明与续费换购
 
@@ -114,7 +114,7 @@ NanoCloud 原1元套餐价格已变为月付 ¥2 起，最高一档 ¥20。四�
 | 双鱼座 | 未单独记录 | 未单独记录 | 当前状态页无双鱼座标签，不能据此推定套餐节点数 |
 | 射手座 | 88 个 | 58 个（客户端选择表另记 38 个） | 库中历史记录，未重新导入核验 |
 
-2026 年 11 月 2 日通过 Edge 查看[官方节点状态页](https://edu.yuque.men/app/node)，当前账号共可见 92 条记录，其中无标签 2 条、白羊座标签 10 条、射手座标签 80 条。状态页条数、套餐权益和客户端实际导入数量是不同口径。
+2026 年 11 月 30 日通过 Edge 查看[官方节点状态页](https://edu.yuque.men/app/node)，当前账号共可见 90 条记录，其中无标签 2 条、白羊座标签 10 条、射手座标签 78 条。状态页条数、套餐权益和客户端实际导入数量是不同口径。
 
 ### “通用”与“流量”节点
 
@@ -137,7 +137,7 @@ NanoCloud 原1元套餐价格已变为月付 ¥2 起，最高一档 ¥20。四�
 
 <img width="2491" height="955" alt="ITDOG 持续 Ping 的全国测试结果" src="https://github.com/user-attachments/assets/db72a689-4b6c-4544-82ad-5f23730e74dc" />
 
-### 把 5G 试用流量用在关键测试上
+### 把试用流量用在关键测试上
 
 | 测试 | 建议方法 | 重点观察 |
 | --- | --- | --- |
@@ -400,7 +400,7 @@ Burp Suite、Charles、Fiddler、mitmproxy 等工具的做法不同：
 
 ## 来源与更新
 
-- 套餐与节点状态：[官方购买页](https://edu.yuque.men/app/plan)、[节点状态](https://edu.yuque.men/app/node)及[常见问题解答](https://edu.yuque.men/app/knowledge/15?lang=zh-CN)，于 2026 年 11 月 2 日通过 Edge 核对；客户端导入数量保留库中历史记录，未重新导入核验。
+- 套餐与节点状态：[官方购买页](https://edu.yuque.men/app/plan)、[节点状态](https://edu.yuque.men/app/node)及[常见问题解答](https://edu.yuque.men/app/knowledge/15?lang=zh-CN)，于 2026 年 11 月 30 日通过 Edge 核对；客户端导入数量保留库中历史记录，未重新导入核验。
 - [AWS Lightsail Pricing](https://aws.amazon.com/lightsail/pricing/)
 - [DigitalOcean Droplet Pricing](https://www.digitalocean.com/pricing/droplets)
 - [Vultr Plans API](https://api.vultr.com/v2/plans?type=vc2&per_page=100)
