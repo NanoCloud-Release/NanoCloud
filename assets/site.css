@@ -74,6 +74,14 @@ h1 em { color:var(--green); font-style:normal; }
 .plan-panel-facts dt { color:var(--muted); font-size:13px; }
 .plan-panel-facts dd { margin:0; font-weight:700; }
 .plan-checkin-note { margin:10px 0 0; color:var(--muted); font-size:14px; }
+.plan-checkin-value {
+  display: block;
+  margin-block-start: 0.25rem;
+  color: var(--muted);
+  font-size: 0.875rem;
+  font-weight: 500;
+  line-height: 1.5;
+}
 @media (max-width:650px) { .plan-panel-facts { grid-template-columns:repeat(2,minmax(0,1fr)); } }
 @media (max-width:480px) {
   #plans .plan-grid { grid-template-columns:repeat(2,minmax(0,1fr)); }
