@@ -11,8 +11,8 @@ NanoCloud 目前套餐月付 **¥2–¥20**，四档提供 **100–650 GB** 流�
 
 | 入口 | 地址 | 用途 |
 | --- | --- | --- |
-| AFF 注册 | [试用注册](https://edu.yuque.men/auth/register?code=KGPt0kjX) | 邀请码 `KGPt0kjX`，领白羊座 2 天试用（5G + 3G，共 8G） |
-| 备用注册 | [备用入口](https://edge.shimo.men/auth/register?code=KGPt0kjX) | 主入口无法访问时使用 |
+| AFF 注册 | [立即注册](https://airport.trade/nanocloud) | 邀请码 `KGPt0kjX`，自动测速最快线路，领白羊座 2 天试用（5G + 3G，共 8G） |
+| 官网入口 | [智能测速入口](https://airport.trade/nanocloud/official) | 浏览器并发测速多条官方线路，自动跳转延迟最低入口 |
 | 普通注册 | [直接注册](https://edu.yuque.men/auth/register) | 不使用邀请码 |
 | Pages 指南 | [NanoCloud 机场介绍](https://nanocloud-release.github.io/NanoCloud/) | 套餐、客户端、教程和排障 |
 | 教程频道 | [NanoCloudWiki](https://t.me/NanoCloudWiki) | 客户端下载与使用教程 |
@@ -145,7 +145,7 @@ NanoCloud 目前套餐月付 **¥2–¥20**，四档提供 **100–650 GB** 流�
 
 ## 常见问题速查
 
-未登录可使用[官网](https://edu.yuque.men/auth/register?code=KGPt0kjX)右下角 24 小时 AI 客服；登录后查看 [NanoCloud 官方使用文档](https://edu.yuque.men/app/knowledge)。Windows 版仅支持 Win10 及以上，排查前先彻底退出冲突代理、VPN 或安全软件。
+未登录可使用[官网](https://airport.trade/nanocloud/official)右下角 24 小时 AI 客服；登录后查看 [NanoCloud 官方使用文档](https://edu.yuque.men/app/knowledge)。Windows 版仅支持 Win10 及以上，排查前先彻底退出冲突代理、VPN 或安全软件。
 
 | 现象 | 按教程怎么处理 |
 | --- | --- |
