@@ -1,9 +1,9 @@
-# NanoCloud 机场：2 元起、2 天 5G + 3G 试用与客户端指南
+# NanoCloud 机场：2 元起、2 天 5G + 2.5G 试用与客户端指南
 
-NanoCloud 目前套餐月付 **¥2–¥20**，四档提供 **100–650 GB** 流量与 **2–10 台**设备并发；如仍需 ¥1/100G 入门档，可考虑同一运营商的 [Phantom](https://airport.trade/phantom)（节点高度重合）。通过下方 AFF 入口注册可领取 **白羊座 2 天试用（基础 5 GB + 额外 3 GB，合计 8 GB）**。
+NanoCloud 目前套餐月付 **¥2–¥20**，四档提供 **100–650 GB** 流量与 **2–10 台**设备并发；如仍需 ¥1/100G 入门档，可考虑同一运营商的 [Phantom](https://airport.trade/phantom)（节点高度重合）。通过下方 AFF 入口注册可领取 **白羊座 2 天试用（基础 5 GB + 额外 2.5 GB，合计 7.5 GB）**。
 
 ![最低月付](https://img.shields.io/badge/最低月付-¥2-1f883d)
-![白羊座试用](https://img.shields.io/badge/AFF试用-2天%20%7C%205G%20%2B%203G-0969da)
+![白羊座试用](https://img.shields.io/badge/AFF试用-2天%20%7C%205G%20%2B%202.5G-0969da)
 ![每月流量](https://img.shields.io/badge/每月流量-100G--650G-b54708)
 ![同时在线](https://img.shields.io/badge/同时在线-2--10台-8250df)
 
@@ -11,7 +11,7 @@ NanoCloud 目前套餐月付 **¥2–¥20**，四档提供 **100–650 GB** 流�
 
 | 入口 | 地址 | 用途 |
 | --- | --- | --- |
-| AFF 注册 | [立即注册](https://airport.trade/nanocloud) | 邀请码 `KGPt0kjX`，自动测速最快线路，领白羊座 2 天试用（5G + 3G，共 8G） |
+| AFF 注册 | [立即注册](https://airport.trade/nanocloud) | 邀请码 `KGPt0kjX`，自动测速最快线路，领白羊座 2 天试用（5G + 2.5G，共 7.5G） |
 | 官网入口 | [智能测速入口](https://airport.trade/nanocloud/official) | 浏览器并发测速多条官方线路，自动跳转延迟最低入口 |
 | Pages 指南 | [NanoCloud 机场介绍](https://nanocloud.jichang.space/) | 套餐、客户端、教程和排障 |
 | 教程频道 | [NanoCloudWiki](https://t.me/NanoCloudWiki) | 客户端下载与使用教程 |
