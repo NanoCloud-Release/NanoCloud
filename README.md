@@ -1,6 +1,6 @@
 # NanoCloud 机场：2 元起、2 天 5G + 3G 试用与客户端指南
 
-NanoCloud 目前套餐月付 **¥2–¥20**，四档提供 **100–650 GB** 流量与 **2–10 台**设备并发；如仍需 ¥1/100G 入门档，可考虑同一运营商的 [Phantom](https://pin.dianping.men/auth/register?code=vyMwqgOF)（节点高度重合）。通过下方 AFF 入口注册可领取 **白羊座 2 天试用（基础 5 GB + 额外 3 GB，合计 8 GB）**。
+NanoCloud 目前套餐月付 **¥2–¥20**，四档提供 **100–650 GB** 流量与 **2–10 台**设备并发；如仍需 ¥1/100G 入门档，可考虑同一运营商的 [Phantom](https://airport.trade/phantom)（节点高度重合）。通过下方 AFF 入口注册可领取 **白羊座 2 天试用（基础 5 GB + 额外 3 GB，合计 8 GB）**。
 
 ![最低月付](https://img.shields.io/badge/最低月付-¥2-1f883d)
 ![白羊座试用](https://img.shields.io/badge/AFF试用-2天%20%7C%205G%20%2B%203G-0969da)
@@ -13,8 +13,7 @@ NanoCloud 目前套餐月付 **¥2–¥20**，四档提供 **100–650 GB** 流�
 | --- | --- | --- |
 | AFF 注册 | [立即注册](https://airport.trade/nanocloud) | 邀请码 `KGPt0kjX`，自动测速最快线路，领白羊座 2 天试用（5G + 3G，共 8G） |
 | 官网入口 | [智能测速入口](https://airport.trade/nanocloud/official) | 浏览器并发测速多条官方线路，自动跳转延迟最低入口 |
-| 普通注册 | [直接注册](https://edu.yuque.men/auth/register) | 不使用邀请码 |
-| Pages 指南 | [NanoCloud 机场介绍](https://nanocloud-release.github.io/NanoCloud/) | 套餐、客户端、教程和排障 |
+| Pages 指南 | [NanoCloud 机场介绍](https://nanocloud.jichang.space/) | 套餐、客户端、教程和排障 |
 | 教程频道 | [NanoCloudWiki](https://t.me/NanoCloudWiki) | 客户端下载与使用教程 |
 | Telegram Bot | [@NanoAir_bot](https://t.me/NanoAir_bot) | 购买、订阅、每日签到与工单反馈 |
 
@@ -58,7 +57,7 @@ NanoCloud 目前套餐月付 **¥2–¥20**，四档提供 **100–650 GB** 流�
 ## 快速开始与 2 天试用
 
 1. 通过上方 AFF 链接注册并登录控制台。
-2. **安装或导入**：无现成代理软件可用“APP 下载”装官方端；已有客户端可直接“一键导入”。Windows 官方端请按[使用文档](https://edu.yuque.men/app/knowledge)先装好教程提供的公开根证书（原理见下方排障折叠栏）。
+2. **安装或导入**：无现成代理软件可用“APP 下载”装官方端；已有客户端可直接“一键导入”。Windows 官方端请按[使用文档](https://airport.trade/nanocloud/official)先装好教程提供的公开根证书（原理见下方排障折叠栏）。
 3. **等待生效**：首次试用或下单后需等待约 **5 分钟**节点同步，在此之前测速显示 `timeout` 属正常现象。
 4. **“通用”与“流量”节点**：
    - **通用节点**（推荐首连）：走 IPv4，绝大部分宽带和手机网络可直连。
@@ -92,7 +91,7 @@ NanoCloud 目前套餐月付 **¥2–¥20**，四档提供 **100–650 GB** 流�
 
 | 观察项目 | 主要看什么 | 直接测试 / 技能 | 级别 |
 | --- | --- | --- | --- |
-| 客户端配置 | 节点地址、端口、协议、SNI、传输方式、当前选中的节点 | 客户端自己的状态页；[NanoCloud 文档](https://edu.yuque.men/app/knowledge)只作配置说明 | 基础 |
+| 客户端配置 | 节点地址、端口、协议、SNI、传输方式、当前选中的节点 | 客户端自己的状态页；[NanoCloud 文档](https://airport.trade/nanocloud/official)只作配置说明 | 基础 |
 | 出口 IP | 实际 IPv4/IPv6、ASN、运营商、地区和注册网段 | [IPCheck.DigVPS](https://ipcheck.digvps.com/) | 基础 |
 | IP 信誉 | IP 质量分、代理/VPN 标签、机房属性、邻近网段风险 | [IPCheck.DigVPS](https://ipcheck.digvps.com/)、[IPLark](https://iplark.com/)、[MeowVPS IP 检测](https://meowvps.com/tools/ip-check/) | 可选 |
 | DNS、WebRTC 和代理泄漏 | DNS 是否绕过代理，WebRTC 是否暴露真实地址，IPv4/IPv6 是否走了不同出口 | [BrowserLeaks IP](https://browserleaks.com/ip)、[BrowserLeaks DNS](https://browserleaks.com/dns)、[BrowserLeaks WebRTC](https://browserleaks.com/webrtc)、[DNS Leak Test](https://www.dnsleaktest.com/)、[IPLeak](https://ipleak.net/) | 必要 |
@@ -111,7 +110,7 @@ NanoCloud 目前套餐月付 **¥2–¥20**，四档提供 **100–650 GB** 流�
 - **需链式代理、自定义分流或固定 AI 出口** → **Clash Verge / Mihomo 等开源客户端**：支持 `dialer-proxy` 链式落地与规则分流，桌面明文订阅最高可拉 **67 / 90** 个节点。
 - **苹果设备（iOS / iPadOS / macOS）** → 推荐 **Nextin**（`mihomo` 核心、支持站点识别码免配置）或 **Shadowrocket**；如需拉取 `mieru` 节点可在 Nextin 自定义带 `mihomo/1.19+` 的 Node UA。
 
-> **2026-12-02 节点实测口径**：[节点状态页](https://edu.yuque.men/app/node)共 **90** 条记录（**58 在线 / 32 离线**），含 `VLESS`（45）、`TUIC`（26）、`mieru`（16）、`hysteria`（3）；多 UA 订阅下发中，Clash Verge / Mihomo 可拉取 **67 条明文节点**（开源端最高），其余 **23 条 `VLESS` 节点**仅封装在官方端加密订阅中。
+> **2026-12-02 节点实测口径**：[节点状态页](https://airport.trade/nanocloud/official)共 **90** 条记录（**58 在线 / 32 离线**），含 `VLESS`（45）、`TUIC`（26）、`mieru`（16）、`hysteria`（3）；多 UA 订阅下发中，Clash Verge / Mihomo 可拉取 **67 条明文节点**（开源端最高），其余 **23 条 `VLESS` 节点**仅封装在官方端加密订阅中。
 
 <details>
 <summary><strong>展开客户端详细对比（内核、平台、2026-12-02 实测拉取节点数与差异原因）</strong></summary>
@@ -139,13 +138,13 @@ NanoCloud 目前套餐月付 **¥2–¥20**，四档提供 **100–650 GB** 流�
 | 猎户座 | 54–55 个 | 27 个（历史） | 库中历史记录，未重新导入核验 |
 | 白羊座 | 未单独记录 | 未单独记录 | 状态页有 10 条白羊座标签，不等同于套餐全部节点 |
 | 双鱼座 | 未单独记录 | 未单独记录 | 状态页无独立双鱼座标签，不能据此推定总数 |
-| 射手座 | 88 个 | 38–58 个（历史） / **67 个**（Clash Verge 2026-12-02 实测） | 以控制台 [节点状态页](https://edu.yuque.men/app/node)（90 条：无标签 2、白羊 10、射手 78）及实际导入为准 |
+| 射手座 | 88 个 | 38–58 个（历史） / **67 个**（Clash Verge 2026-12-02 实测） | 以控制台 [节点状态页](https://airport.trade/nanocloud/official)（90 条：无标签 2、白羊 10、射手 78）及实际导入为准 |
 
 </details>
 
 ## 常见问题速查
 
-未登录可使用[官网](https://airport.trade/nanocloud/official)右下角 24 小时 AI 客服；登录后查看 [NanoCloud 官方使用文档](https://edu.yuque.men/app/knowledge)。Windows 版仅支持 Win10 及以上，排查前先彻底退出冲突代理、VPN 或安全软件。
+未登录可使用[官网](https://airport.trade/nanocloud/official)右下角 24 小时 AI 客服；登录后查看 [NanoCloud 官方使用文档](https://airport.trade/nanocloud/official)。Windows 版仅支持 Win10 及以上，排查前先彻底退出冲突代理、VPN 或安全软件。
 
 | 现象 | 按教程怎么处理 |
 | --- | --- |
@@ -170,7 +169,7 @@ Windows 版 Nano 登录出现如下提示，常见原因是系统根证书库缺
 登录失败：type 'String' is not a subtype of type 'int' of 'index'
 ```
 
-按 [NanoCloud 官方使用文档](https://edu.yuque.men/app/knowledge) 安装 `https_windows.crt` 后，Windows 会把 `ISRG Root X1` 公钥写入受信任的根证书库，用于验证 Let's Encrypt 签发的服务器证书。
+按 [NanoCloud 官方使用文档](https://airport.trade/nanocloud/official) 安装 `https_windows.crt` 后，Windows 会把 `ISRG Root X1` 公钥写入受信任的根证书库，用于验证 Let's Encrypt 签发的服务器证书。
 
 ### 完整的 HTTPS 证书验证流程
 
@@ -319,9 +318,9 @@ sequenceDiagram
 <details>
 <summary><strong>展开：来源与更新记录</strong></summary>
 
-- **2026-12-02 实测更新**：核对[节点状态页](https://edu.yuque.men/app/node)与 `/user/server/fetch` 共 **90** 条节点（58 在线 / 32 离线）；验证多 UA 订阅下发上限（Clash Verge / Mihomo 明文 67/90，sing-box / Nextin 51/90，v2rayN 50/90）；实测 Nano Windows 官方客户端（`1.0.10+1` / `2.0.1+2`）内置内核为 **`sing-box`**（非 Mihomo），并确认官方端通过应用层加密 Base64 下发节点、公开 `ISRG Root X1` 证书仅负责 TLS 握手。
+- **2026-12-02 实测更新**：核对[节点状态页](https://airport.trade/nanocloud/official)与 `/user/server/fetch` 共 **90** 条节点（58 在线 / 32 离线）；验证多 UA 订阅下发上限（Clash Verge / Mihomo 明文 67/90，sing-box / Nextin 51/90，v2rayN 50/90）；实测 Nano Windows 官方客户端（`1.0.10+1` / `2.0.1+2`）内置内核为 **`sing-box`**（非 Mihomo），并确认官方端通过应用层加密 Base64 下发节点、公开 `ISRG Root X1` 证书仅负责 TLS 握手。
 - **2026-12-02 每日签到核对**：按官方签到页面实测核对（7 天一轮循环累加，30 天全勤累计 98.5G，每日 24:00 刷新，中断重置第 1 天）。
-- **2026-11-30 控制台核对**：[官方购买页](https://edu.yuque.men/app/plan)、[节点状态](https://edu.yuque.men/app/node)及[常见问题解答](https://edu.yuque.men/app/knowledge/15?lang=zh-CN)。
+- **2026-11-30 控制台核对**：[官方购买页](https://airport.trade/nanocloud/official)、[节点状态](https://airport.trade/nanocloud/official)及[常见问题解答](https://airport.trade/nanocloud/official)。
 - 自建参考报价：[AWS Lightsail Pricing](https://aws.amazon.com/lightsail/pricing/) · [DigitalOcean Droplet Pricing](https://www.digitalocean.com/pricing/droplets) · [Vultr Plans API](https://api.vultr.com/v2/plans?type=vc2&per_page=100) · [Akamai Cloud Linode Types API](https://api.linode.com/v4/linode/types?page_size=100)。
 
 </details>
