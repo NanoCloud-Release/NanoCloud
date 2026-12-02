@@ -550,3 +550,12 @@ h1, h2, h3 { letter-spacing: 0; }
   .documentation-page .marketing-section-intro h2 { font-size: 30px; }
   .plan-detail-section .marketing-section-intro h2 { font-size: 28px; }
 }
+.client-compare-details { margin-top: 22px; border: 1px solid var(--marketing-line, var(--line, #e5e7eb)); border-radius: 14px; background: var(--bg, #fff); padding: 14px 18px; }
+.client-compare-details > summary { cursor: pointer; font-weight: 700; font-size: 15px; color: var(--ink, #111); padding: 4px 0; }
+.client-compare-details > summary:focus-visible { outline: 3px solid #b86b21; outline-offset: 4px; }
+.client-compare-wrap { margin-top: 14px; overflow-x: auto; -webkit-overflow-scrolling: touch; }
+.client-compare-table { width: 100%; min-width: 720px; border-collapse: collapse; font-size: 14px; line-height: 1.6; }
+.client-compare-table th, .client-compare-table td { padding: 10px 12px; border-bottom: 1px solid var(--marketing-line, var(--line, #e5e7eb)); text-align: left; vertical-align: top; }
+.client-compare-table th { font-weight: 700; color: var(--ink, #111); background: rgba(127, 127, 127, .06); white-space: nowrap; }
+.client-compare-table td:nth-child(4) { white-space: nowrap; font-variant-numeric: tabular-nums; }
+.client-compare-note { margin: 12px 0 2px; font-size: 13px; line-height: 1.7; color: var(--marketing-muted, var(--muted, #555)); }

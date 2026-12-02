@@ -1,74 +1,30 @@
 # NanoCloud 机场：2 元起、2 天 5G + 3G 试用与客户端指南
 
-NanoCloud 原1元套餐价格已变为月付 ¥2 起，最高一档 ¥20。四档套餐提供 100–650G 流量，可同时连接 2–10 台设备。仍在寻找1元100G机场的用户可以使用同一运营商的[Phahtom](https://pin.dianping.men/auth/register?code=vyMwqgOF) （节点基本相同）
-
-想先确认自己的线路是否合适，可以通过 AFF 入口领取白羊座 2 天 / 5G + 3G 试用。
-下面按注册、客户端、节点、测试和排障的顺序整理。
+NanoCloud 目前套餐月付 **¥2–¥20**，四档提供 **100–650 GB** 流量与 **2–10 台**设备并发；如仍需 ¥1/100G 入门档，可考虑同一运营商的 [Phantom](https://pin.dianping.men/auth/register?code=vyMwqgOF)（节点高度重合）。通过下方 AFF 入口注册可领取 **白羊座 2 天试用（基础 5 GB + 额外 3 GB，合计 8 GB）**。
 
 ![最低月付](https://img.shields.io/badge/最低月付-¥2-1f883d)
 ![白羊座试用](https://img.shields.io/badge/AFF试用-2天%20%7C%205G%20%2B%203G-0969da)
 ![每月流量](https://img.shields.io/badge/每月流量-100G--650G-b54708)
 ![同时在线](https://img.shields.io/badge/同时在线-2--10台-8250df)
 
-**[已过期年付优惠：9 月 24 日至 10 月 8 日使用 `MOON2026` 享 85 折](#限时年付优惠码)**
-
-## NanoCloud 注册入口与[独立指南](https://nanocloud-release.github.io/NanoCloud/)
+## 注册入口与官方资源
 
 | 入口 | 地址 | 用途 |
 | --- | --- | --- |
-| AFF 注册 | [试用注册](https://edu.yuque.men/auth/register?code=KGPt0kjX) | 白羊座 2 天试用，基础 5G + 额外 3G，合计 8G |
+| AFF 注册 | [试用注册](https://edu.yuque.men/auth/register?code=KGPt0kjX) | 邀请码 `KGPt0kjX`，领白羊座 2 天试用（5G + 3G，共 8G） |
 | 备用注册 | [备用入口](https://edge.shimo.men/auth/register?code=KGPt0kjX) | 主入口无法访问时使用 |
 | 普通注册 | [直接注册](https://edu.yuque.men/auth/register) | 不使用邀请码 |
 | Pages 指南 | [NanoCloud 机场介绍](https://nanocloud-release.github.io/NanoCloud/) | 套餐、客户端、教程和排障 |
 | 教程频道 | [NanoCloudWiki](https://t.me/NanoCloudWiki) | 客户端下载与使用教程 |
-| Telegram Bot | [@NanoAir_bot](https://t.me/NanoAir_bot) | 购买、订阅、签到与反馈 |
+| Telegram Bot | [@NanoAir_bot](https://t.me/NanoAir_bot) | 购买、订阅、每日签到与工单反馈 |
 
+- **试用提醒**：建议先把 2 天试用额度用完再下单，**试用期间购买会直接覆盖剩余的试用时间和流量**。
+- **每日签到**：通过 [@NanoAir_bot](https://t.me/NanoAir_bot) 每日 24:00 刷新，按 7 天一轮循环累加（依次为 `1G / 1.5G / 2G / 2.5G / 3G / 4G / 10G`），30 天全勤累计 **98.5 GB**，中断后从第 1 天重新计算。
 
-邀请码是 `KGPt0kjX`。通过它注册可领取白羊座 2 天试用，基础流量 5G，额外 3G，合计 8G。普通注册入口无需邀请码，试用权益以注册后显示为准。
+## 套餐配置与价格
 
-建议先把试用用完再购买，**试用期间购买会直接覆盖剩余的试用时间和流量**。
-安装 NanoCloud 官方客户端并按教程导入证书，可以看到更多节点。以当前记录为例，猎户座开源客户端可导入 27 个节点，官方客户端有 54 个；射手座开源客户端有 58 个，官方客户端有 88 个。不同套餐的订阅内容会变化，数字只作当时参考。官方客户端支持 Android、Windows 和 macOS，使用 Mihomo 内核，这一点与 Clash Verge 相同。奇怪的是写配置的时候拉取的节点不知为何就是不一样
-先看[使用文档](https://edu.yuque.men/app/knowledge)中对应平台的 Nano 教程。Windows 需要导入教程提供的公开证书，才能正常登录官方客户端。
-如果希望继续使用自己的代理软件，可以让 AI agent 调用 [Sub2Clash](https://github.com/0xWans/Sub2Clash) 解密后再导入。这个方案同样需要客户端和证书，拿到节点信息后也可能因保护措施升级而失效，但链式代理、自定义配置和自定义分流都更方便。
-
-
-## NanoCloud 能提供什么
-
-- 四档套餐，分别提供 100G（100Mbps）、300G（300Mbps）、480G（500Mbps）和 650G（不限速）月流量。
-- 当前节点状态页可见英国、美国、香港、日本、新加坡、马来西亚、台湾和韩国等地区节点，共 90 条，60 条正常、30 条离线（2026 年 11 月 30 日核对，当前账号可见列表），协议标签包括 VLESS（45 条）、TUIC（26 条）、hysteria（3 条）和 mieru（16 条）；具体节点、标签和状态以控制台实时信息为准。
-- 官方客户端按教程配置即可，不用像 Clash Verge 那样自己维护一套复杂配置。
-- [@NanoAir_bot](https://t.me/NanoAir_bot) 可以购买、获取订阅、每日签到和提交工单；每日签到（每日 24:00 刷新）按 7 天一轮循环累加（第 1–7 天依次为 1G / 1.5G / 2G / 2.5G / 3G / 4G / 10G 大礼包），30 天全勤累计可领 98.5G，中断后从第 1 天重新计算。
-- 白羊座及以上套餐另有 Telegram 专用代理。
-- 同套餐续费会保留剩余时间。想换套餐时，原套餐的剩余价值可以自动折抵。
-- 有手把手教授的详细文档
-- 官网直连，无需代理即可获取配置。
-- 20元档提供BGP中转
-
-## NanoCloud 不提供什么
-
-- 家宽
-- IEPL/IPLC 专线
-- 中转
-
-## 限时年付优惠码
-
-> **优惠码：`MOON2026`（已过期）**
-> 有效期：**2026 年 9 月 24 日至 10 月 8 日**（含首尾日期）
-> 年付专属 **85 折**，适用于白羊座和射手座套餐。
-
-购买时将付款周期切换为“年付”，在订单中填写 `MOON2026`，并确认页面显示折扣后再提交。优惠码不适用于月付。
-
-## 如何判断自己需要的客户端
-需求首位。如果你要使用对 IP 质量敏感的 ChatGPT Pro 或 Claude Max以及流媒体，并打算自购固定 ISP 作为链式代理，就需要开源客户端或直接使用内核。官方客户端没有提供这种配置入口。
-想要更稳定和更多节点，用官方客户端。当开源客户端拉取的节点不好用的时候，比如特殊时期封锁加重，推荐使用官方客户端。
-
-## 套餐配置和价格
-
-![NanoCloud 控制台套餐页](assets/nanocloud-plans.png)
-
-截图时间为 2026 年 11 月 30 日。购买前请再看一次控制台。
-
-*套餐价格、流量、带宽、设备数和退款规则核对时间为 2026 年 11 月 30 日，来源为官方购买页和常见问题解答。*
+- **包含能力**：官网直连免代理拉取配置、白羊座及以上附带 Telegram 专用代理、同套餐续费保留剩余时长、换购自动折抵余额，**¥20 射手座含部分 BGP 中转节点**。
+- **不包含**：家宽、IEPL/IPLC 专线、全套餐国内中转（仅部分节点含 BGP 中转，主力以直连为主）。
 
 | 套餐 | 月付 | 基础流量 + 签到加量 | 带宽 | 设备 | 适合 |
 | --- | ---: | ---: | ---: | ---: | --- |
@@ -77,65 +33,46 @@ NanoCloud 原1元套餐价格已变为月付 ¥2 起，最高一档 ¥20。四�
 | 双鱼座 | ¥15 | 480G + 98.5G（每日签到最高） | 500Mbps | 8 台 | 多设备和较高流量需求，不支持退款 |
 | 射手座 | ¥20 | 650G + 98.5G（每日签到最高） | 不限速 | 10 台 | 家庭共享与重度使用，不支持退款 |
 
-### 优惠码适用说明与续费换购
+![NanoCloud 控制台套餐页](assets/nanocloud-plans.png)
 
-已有猎户座、白羊座或射手座套餐的用户，也可以使用优惠码购买或升级年付订阅。更换套餐时请同时参考下方的抵扣规则。
+*套餐价格、流量、带宽与设备数以控制台当前购买页及结算页为准；年付价格为月付的 12 倍，流量重置包为月付的 8 折。*
 
-如果流量需求不大，可以和朋友合购一个白羊座或射手座年付套餐。请自行管理账号和订阅地址，避免将订阅分享给无关人员；同时在线设备上限分别为白羊座 5 台、射手座 10 台。
+<details>
+<summary><strong>展开续费、换购抵扣规则与历史过期优惠码</strong></summary>
 
 ### 续费与换购
 
-- **同套餐续费：** 如果剩余流量较多，套餐到期时间顺延，当前流量保留到下一个账单日再重置；如果剩余流量很少或已经用完，系统会重置已用流量，并从续费当天重新计算套餐时间。
-- **更换套餐：** 系统自动抵扣原套餐剩余价值，并收取 15% 手续费后计入退款余额。已用流量低于 10% 时按 30 天折算一个月，高于或等于 10% 时按 31 天折算，月份取整。
+- **同套餐续费**：剩余流量较多时到期时间顺延，当前流量保留到下个账单日再重置；剩余流量较少或耗尽时，系统重置已用流量并从续费当天起算周期。
+  - *示例*：小明 10 月 1 日购白羊座、10 月 25 日续费同档。若已用 200G/剩 100G，到期顺延 31 天并在下期重置流量；若已用达 280G 或耗尽，流量立即重置并从 10 月 25 日重算周期。
+- **更换套餐**：自动抵扣原套餐剩余价值，扣除 **15% 手续费** 后计入退款余额；已用流量 `< 10%` 按 30 天折算整月，`>= 10%` 按 31 天折算整月，月份取整。
+  - *示例*：猎户座年付 ¥24 用量不足 10% 且剩 364 天：`364 ÷ 30 = 12` 个整月，抵扣额 `12 × ¥2 × 85% = ¥20.40`，换购 ¥10 白羊座后退款余额为 ¥10.40。
+- **合购说明**：可按设备上限（白羊座 5 台、射手座 10 台）自管账号，勿向无关人员泄露订阅地址。
 
-例如，小明 10 月 1 日购买白羊座，10 月 25 日续费一个月白羊座。如果此时已用 200G、剩余 100G，套餐到期时间顺延 31 天，流量在下个套餐生效时重置；如果已用流量达到 280G 或已经用完，则流量立即重置，套餐时间从 10 月 25 日重新计算。
+### 历史优惠码（均已过期）
 
-再如猎户座年付 ¥24，使用不到 10%，还剩 364 天：`364 ÷ 30 = 12` 个整月，抵扣金额为 `12 × ¥2 × 85% = ¥20.40`。换购 ¥10 的白羊座后，退款余额为 ¥10.40。
+- `MOON2026`（2026 年 9 月 24 日–10 月 8 日，白羊/射手年付 85 折，已过期）
+- `OFF61885`（618 活动，已过期） · `MAYDAY85`（劳动节活动，已过期） · 新年优惠码（已过期）
 
-当前套餐列表显示月付，年付和流量重置包可在订阅订单的付款周期中选择，年付价格为月付价格的 12 倍，流量重置包价格为月付价格的八折。
-新年优惠码已过期。
-劳动节优惠码 `MAYDAY85` 已过期。
-618 优惠码 `OFF61885` 过期
-
-## 客户端与节点类型
-
-### 客户端选择
-
-| 使用方式 | 支持平台或客户端 | 特点 |
-| --- | --- | --- |
-| NanoCloud 官方客户端 | Android、Windows、macOS | 配置省事，节点更完整；猎户座 55 个，射手座 88 个 |
-| 控制台一键导入 | Hiddify Next、Clash Verge、FlClash、Karing、sing-box | 继续使用熟悉的客户端和自定义配置；猎户座 27 个，射手座 38 个 |
-| 本地转换 | [Sub2Clash](https://github.com/0xWans/Sub2Clash) | 适合熟悉 Clash 配置、需要自己改规则的用户 |
-
-### 各档节点数量记录
-
-| 套餐 | 官方客户端记录 | 开源客户端导入记录 | 核验范围 |
-| --- | --- | --- | --- |
-| 猎户座 | 54 个（客户端选择表另记 55 个） | 27 个 | 库中历史记录，未重新导入核验 |
-| 白羊座 | 未单独记录 | 未单独记录 | 状态页有 10 条白羊座标签，不能等同于套餐节点总数 |
-| 双鱼座 | 未单独记录 | 未单独记录 | 当前状态页无双鱼座标签，不能据此推定套餐节点数 |
-| 射手座 | 88 个 | 58 个（客户端选择表另记 38 个） | 库中历史记录，未重新导入核验 |
-
-2026 年 11 月 30 日通过 Edge 查看[官方节点状态页](https://edu.yuque.men/app/node)，当前账号共可见 90 条记录，其中无标签 2 条、白羊座标签 10 条、射手座标签 78 条。状态页条数、套餐权益和客户端实际导入数量是不同口径。
-
-### “通用”与“流量”节点
-
-- **通用节点：** 走 IPv4，绝大多数设备可以直接使用。
-- **流量节点：** 走 IPv6。手机流量通常能联通，电脑则要求光猫、路由器、运营商、设备和客户端每个环节都支持 IPv6，否则会显示 timeout。可以用 [test-IPv6](https://test-ipv6.com/) 检查本机；没有 IPv6 就无法使用这类节点。
+</details>
 
 ## 快速开始与 2 天试用
 
-1. 用 AFF 试用注册，然后进入控制台。
-2. 没有代理客户端就点“APP 下载”安装官方客户端；已经有客户端则用“一键导入”。先看[使用文档](https://edu.yuque.men/app/knowledge)中对应平台的 Nano 教程。Windows 需要导入教程提供的公开证书；担心证书安全时，先看[证书说明](https://nanocloud-release.github.io/NanoCloud/#troubleshooting)。
-3. 第一次试用或购买后，服务器可能要过几分钟才能联通。在此之前，节点测速一般会显示 timeout。
-4. 第一次先连“通用”节点，打开几个常用网页，确认基本连接正常。
-5. 晚高峰再测 AI、流媒体、登录网站和故障恢复。
+1. 通过上方 AFF 链接注册并登录控制台。
+2. **安装或导入**：无现成代理软件可用“APP 下载”装官方端；已有客户端可直接“一键导入”。Windows 官方端请按[使用文档](https://edu.yuque.men/app/knowledge)先装好教程提供的公开根证书（原理见下方排障折叠栏）。
+3. **等待生效**：首次试用或下单后需等待约 **5 分钟**节点同步，在此之前测速显示 `timeout` 属正常现象。
+4. **“通用”与“流量”节点**：
+   - **通用节点**（推荐首连）：走 IPv4，绝大部分宽带和手机网络可直连。
+   - **流量节点**：走 IPv6，手机流量通常可用，电脑端需光猫、路由器、运营商与客户端全链路开启 IPv6，可用 [test-IPv6](https://test-ipv6.com/) 自检。
+5. **晚高峰验收**：先打开常见网页确认连通，再在 18:00–24:00 实测 AI、流媒体、高风控登录与断线恢复。
+
+<details>
+<summary><strong>展开详细测试顺序、2 天试用验收表与常用检测工具</strong></summary>
 
 ### 一套够用的测试顺序
 
-1. 打开代理工具并连接一个延迟较低的通用节点。
-2. 用 [ITDOG Ping](https://www.itdog.cn/ping) 对节点 IP 做一分钟持续测试，选择自己的省份和运营商，观察延迟变化与丢包。小型 Ping 包和真实业务流量可能走不同策略，所以这一步只作参考。
-3. 打开 YouTube、常用 AI 服务和 Telegram、X、Reddit、Discord，直接测试平时会做的事。
+1. 连接低延迟“通用”节点。
+2. 用 [ITDOG Ping](https://www.itdog.cn/ping) 对节点 IP 做 1 分钟持续测试，选择本省对应运营商观察抖动与丢包（小包 Ping 与真实业务策略可能不同，仅作参考）。
+3. 直接使用 YouTube、常用 AI 服务与 Telegram / X / Reddit / Discord 验收体感。
 
 <img width="2491" height="955" alt="ITDOG 持续 Ping 的全国测试结果" src="https://github.com/user-attachments/assets/db72a689-4b6c-4544-82ad-5f23730e74dc" />
 
@@ -144,15 +81,12 @@ NanoCloud 原1元套餐价格已变为月付 ¥2 起，最高一档 ¥20。四�
 | 测试 | 建议方法 | 重点观察 |
 | --- | --- | --- |
 | 晚高峰 | 18:00–24:00 使用家庭宽带和手机流量 | 超时、断流和重连 |
-| ChatGPT | 连续对话 10–20 分钟 | 自己的身份认知、juice测试结果、思考时长、长回答、登录、验证码和地区 |
+| ChatGPT | 连续对话 10–20 分钟 | 自己的身份认知、juice 测试结果、思考时长、长回答、登录、验证码和地区 |
 | 流媒体 | 连续播放 1080p，并多次拖动进度条 | 缓冲时间 |
 | 登录类网站 | 登录常用 Google、AI 或社交账户（twitter、linuxdo、discord、reddit、X） | 验证次数、识别国家和登录状态 |
 | 故障恢复 | 节点是否 timeout 到影响使用，是否需要频繁切换 | 使用时是否卡顿，切换后多久恢复 |
 
-在终端或Windows Git Bash运行 `bash <(curl -L -s check.unlock.media)`    推荐
-或者
-[流媒体解锁测试](https://unlock.icmp.ing/)会生成命令，可在 PowerShell 或终端中运行。
-
+流媒体解锁可在终端或 Windows Git Bash 运行 `bash <(curl -L -s check.unlock.media)`，或用 [流媒体解锁测试](https://unlock.icmp.ing/) 生成检测命令。
 
 ### 观察方法与工具
 
@@ -162,66 +96,83 @@ NanoCloud 原1元套餐价格已变为月付 ¥2 起，最高一档 ¥20。四�
 | 出口 IP | 实际 IPv4/IPv6、ASN、运营商、地区和注册网段 | [IPCheck.DigVPS](https://ipcheck.digvps.com/) | 基础 |
 | IP 信誉 | IP 质量分、代理/VPN 标签、机房属性、邻近网段风险 | [IPCheck.DigVPS](https://ipcheck.digvps.com/)、[IPLark](https://iplark.com/)、[MeowVPS IP 检测](https://meowvps.com/tools/ip-check/) | 可选 |
 | DNS、WebRTC 和代理泄漏 | DNS 是否绕过代理，WebRTC 是否暴露真实地址，IPv4/IPv6 是否走了不同出口 | [BrowserLeaks IP](https://browserleaks.com/ip)、[BrowserLeaks DNS](https://browserleaks.com/dns)、[BrowserLeaks WebRTC](https://browserleaks.com/webrtc)、[DNS Leak Test](https://www.dnsleaktest.com/)、[IPLeak](https://ipleak.net/) | 必要 |
-| 流媒体解锁 | Netflix、Disney+、YouTube Premium 等服务能否播放和注册 | 在终端或Windows Git Bash运行 `bash <(curl -L -s check.unlock.media)` | 可选 |
+| 流媒体解锁 | Netflix、Disney+、YouTube Premium 等服务能否播放和注册 | 在终端或 Windows Git Bash 运行 `bash <(curl -L -s check.unlock.media)` | 可选 |
 | 近端延迟和路径 | 选择离自己较近的运营商测点，查看 RTT、抖动、丢包和逐跳路径 | [ITDOG 在线 Ping](https://www.itdog.cn/ping/)、[ITDOG 路由追踪/MTR](https://www.itdog.cn/traceroute/) | 基础 |
 | 本机持续质量 | 本机到目标的连续延迟、丢包和路径变化 | Agent 调用 [NextTrace](https://github.com/nxtrace/NTrace-core) skill，优先使用 `nexttrace_mtr_report`，需要原始记录时再用 `nexttrace_mtr_raw` | 高级 |
 | DNS、TCP 和 HTTP 细节 | DNS 解析、端口连通、HTTP 状态，以及解析、连接和 SSL 耗时 | [ITDOG DNS](https://www.itdog.cn/dns/)、[ITDOG TCPing](https://www.itdog.cn/tcping/)、[ITDOG 网站测速](https://www.itdog.cn/http/) | 可选 |
 | 真实业务验收 | 网页、登录、视频、会议、下载或 AI/API 能不能正常使用 | 直接访问实际要用的服务；流媒体需求优先跑解锁测试 | 必要 |
 | BGP / RPKI 节点判断 | IP 对应的前缀、origin ASN、公告状态、RPKI、AS_PATH 和上游信息 | Agent skill：[`ip-network-inference`](https://github.com/NanoCloud-Release/ip-network-inference)。人工复核用 [BGP.Tools](https://bgp.tools/) 和 [RIPEstat](https://stat.ripe.net/) | 高级 |
 
+</details>
 
-## 传输数据安全性
+## 客户端选择与节点说明
 
-所有节点都需要证书验证，不易受MITM攻击（安装证书的校园网能够解包HTTPS，但是无法解包MITM）。
-- VLESS节点 ws + TLS + CDN，未跳过证书验证，不易被 MITM 攻击。隐私性更好，浏览内容数据不会被机场读取*。
-- ~TUIC 和 hy2 节点 —— 自签名直连节点，伪装bing.com，跳过证书验证，内容数据因为https加密不会被偷（跳过证书验证导致流量路径上的每个设备都能够读取目标地址，易遭受MITM，ISP能够获取流量时间戳和目的地，从而关联活动）~
-- TUIC和hy2节点全为需要证书验证节点，不易被MITM（除非需要安装学校提供的证书才能上网的校园网场景、设备被感染安装了危险的证书）
-- mieru 节点 —— 一种适用于现在环境的方案
+- **求省心、要最全节点** → **Nano 官方客户端**：无需维护规则，能解析加密下发的全部节点（如特殊时期部分开源端不可见线路）。
+- **需链式代理、自定义分流或固定 AI 出口** → **Clash Verge / Mihomo 等开源客户端**：支持 `dialer-proxy` 链式落地与规则分流，桌面明文订阅最高可拉 **67 / 90** 个节点。
+- **苹果设备（iOS / iPadOS / macOS）** → 推荐 **Nextin**（`mihomo` 核心、支持站点识别码免配置）或 **Shadowrocket**；如需拉取 `mieru` 节点可在 Nextin 自定义带 `mihomo/1.19+` 的 Node UA。
 
-*不管外层用不用证书验证，由于流量通过了机场主的 VPS 节点，机场主在大部分情况（除非访问支持ESNI的网站并且DNS查询从本机而非VPS节点出发）下都能看到以下两类信息：
-1. 你访问了什么域名（SNI 与目标 IP）：机场主知道你在什么时间访问了 youtube.com 或 github.com，因为他需要负责把数据包路由到目标服务器。
-2. 连接时间、流量大小
-3. 未经加密的明文 HTTP 流量：如果你访问的是古老的、没有小锁的 http:// 纯明文网站，机场主可以在 VPS 落地端直接截获明文内容。
+> **2026-12-02 节点实测口径**：[节点状态页](https://edu.yuque.men/app/node)共 **90** 条记录（**58 在线 / 32 离线**），含 `VLESS`（45）、`TUIC`（26）、`mieru`（16）、`hysteria`（3）；多 UA 订阅下发中，Clash Verge / Mihomo 可拉取 **67 条明文节点**（开源端最高），其余 **23 条 `VLESS` 节点**仅封装在官方端加密订阅中。
 
-**对于信任或者安装证书才能上网的校园网用户**：
-1. 不开 VPN/代理 直连，校园网设备有能力读取所有数据，除非内部内容还有加密
-2. 开VPN/代理，校园网设备能够能够读取DNS，但是无法解开代理的数据，因为第一层需要使用固定公开证书(校园网证书一般是自签证书，才有自己的私钥解包)，所以通过DNS也能读取目的地，通过https流量目的，能够获取vps节点IP（若无转发）。这种情况下因没有研究，我无法提供协议的建议。
+<details>
+<summary><strong>展开客户端详细对比（内核、平台、2026-12-02 实测拉取节点数与差异原因）</strong></summary>
+
+### 主流客户端横评对比（基于 2026-12-02 射手座实测）
+
+| 客户端 | 底层内核 | 支持平台 | 实测拉取节点（/90） | 协议覆盖 / 特性 | 局限与注意点 | 适合人群 |
+| --- | --- | --- | ---: | --- | --- | --- |
+| **Nano 官方客户端 (`2.0.1+2`)** | **`sing-box`**（`1.14.x`，旧版 `1.13.x`） | Win / macOS / Android | 完整（加密下发，历史射手座 ~88） | 解析全部协议含隐藏 `VLESS`，零配置上手 | 无链式代理与自定义规则；Win 登录需装 `ISRG Root X1` 根证书 | 追求省心、需要最全可用节点 |
+| **Clash Verge Rev / Mihomo** | `mihomo` | Win / macOS / Linux | **67 / 90**（开源最高） | 全量 `TUIC`(26) + `mieru`(16) + `hy2`(3) + `VLESS/WS`(22)；完整 `dialer-proxy` | 缺少官方端加密通道内的 23 条 `VLESS` | 桌面主力、AI 固定 ISP 落地、重度分流 |
+| **FlClash / Hiddify / sing-box** | `mihomo` 或 `sing-box` | 全平台 | **51 / 90** | `TUIC`(26) + `hy2`(3) + `VLESS/WS`(22)，轻量化多端体验 | 默认 UA 不下发 `mieru`（FlClash 改为 `clash-verge` UA 可同步拿满 67 条） | 跨平台同步、偏好 `sing-box` |
+| **v2rayN** | 三内核（`xray` / `sing-box` / `mihomo`） | Win / macOS / Linux | **50 / 90** | 默认 URI 拿 `TUIC`(26) + `hy2`(2) + `VLESS/WS`(22) | 默认不拉取 `mieru`；切 Clash UA 可拿满明文 | Windows 老用户、多内核调试 |
+| **Nextin（苹果推荐）** | `mihomo`（闭源） | iOS / iPadOS / macOS / tvOS | **51 / 90**（默认 `meta/nextin`） | 支持站点识别码一键导入，比通用 iOS 工具兼容性更好 | 默认 UA 缺少 `mieru`；需手动配置 `mihomo/1.19+` 风格 Node UA 补齐 | iPhone / Mac 日常用户 |
+
+### 为什么不同客户端节点数不一样？
+
+1. **核心机制（应用层加密订阅）**：2026-12-02 实测确认，Nano 官方桌面端发送特定标识 `User-Agent`（如 `Phantom/1.0.10`）时，订阅接口返回 `HTTP 200` 的**应用层加密 Base64 载荷**（`64,448` 字符），仅由官方客户端本体解密后交给内置的 `sing-box` 内核；而对常见开源 UA 返回明文 YAML/JSON，并屏蔽其中 23 条 `VLESS`（`-G` / `-Z` / `-B,-D(教育)` / `-X` 等）。此外，只有 `clash-verge` / `mihomo` 系明文 UA 会下发 `16` 条 `mieru` 节点。
+2. **证书不参与 Base64 解密**：Windows 教程安装的 `https_windows.crt`（即 `ISRG Root X1` 公钥）仅负责解决 TLS 握手身份验证，让客户端能连上 HTTPS 接口登录拉取，**并不用于解密加密 Base64 订阅内容**。
+3. **本地转换备选**：如需把官方加密节点转进自己的 Clash 配置，可参考 [Sub2Clash](https://github.com/0xWans/Sub2Clash)（仍依赖官方客户端与证书环境，且可能随官方保护升级失效）。
+
+### 历史各档节点记录（未用官方新端重扫前仅作历史参考）
+
+| 套餐 | 官方客户端历史记录 | 开源客户端导入记录（历史 / 2026-12-02 实测） | 说明 |
+| --- | --- | --- | --- |
+| 猎户座 | 54–55 个 | 27 个（历史） | 库中历史记录，未重新导入核验 |
+| 白羊座 | 未单独记录 | 未单独记录 | 状态页有 10 条白羊座标签，不等同于套餐全部节点 |
+| 双鱼座 | 未单独记录 | 未单独记录 | 状态页无独立双鱼座标签，不能据此推定总数 |
+| 射手座 | 88 个 | 38–58 个（历史） / **67 个**（Clash Verge 2026-12-02 实测） | 以控制台 [节点状态页](https://edu.yuque.men/app/node)（90 条：无标签 2、白羊 10、射手 78）及实际导入为准 |
+
+</details>
 
 ## 常见问题速查
-未登录也可以使用[官网](https://edu.yuque.men/auth/register?code=KGPt0kjX)右下角的 24 小时 AI 对话。
-登录查看 [NanoCloud 官方使用文档](https://edu.yuque.men/app/knowledge)，选择对应系统和 Nano 客户端教程。
 
-Windows 客户端仅支持 Windows 10 及以上系统。安装或排查前，先彻底退出其他代理、VPN 和可能拦截网络驱动的安全软件，避免多个工具同时接管系统代理或虚拟网卡。若临时关闭防火墙或安全防护，处理完成后应重新开启。
+未登录可使用[官网](https://edu.yuque.men/auth/register?code=KGPt0kjX)右下角 24 小时 AI 客服；登录后查看 [NanoCloud 官方使用文档](https://edu.yuque.men/app/knowledge)。Windows 版仅支持 Win10 及以上，排查前先彻底退出冲突代理、VPN 或安全软件。
 
 | 现象 | 按教程怎么处理 |
 | --- | --- |
-| 安装程序提示“Windows 已保护你的电脑” | 确认安装包来自官方教程，然后点击“更多信息”→“仍要运行” |
-| 初始化失败：无法连接服务器 | 下载并安装教程中的 `https_windows.crt`，重启 Nano；仍失败时，连接手机热点或换一个网络后再启动 |
-| 登录时报 `String` 不能作为 `int` 索引 | 先按下方证书说明核对并安装 `https_windows.crt`；这可能修复 TLS 信任链问题，但该报错也可能来自服务器响应或客户端兼容性 |
-| 提示缺少 `vcruntime140.dll` | 安装教程提供的 Microsoft Visual C++ 运行库，再重新启动客户端 |
-| 提示“权限不足”或缺少 VPN 权限 | 卸载其他代理和冲突的安全软件并重启电脑，重新安装 Nano 时选择“为所有用户安装”，安装后右键“以管理员身份运行” |
-| 只有浏览器能联网，Steam、Telegram 或模拟器不能用 | 在设置中把连接模式切换为“虚拟网卡”，断开后重新连接；该模式需要管理员权限并接管电脑全部流量 |
-| 部分网站打不开 | 把路由模式从“自动”切换为“全局”，断开后重新连接；全局模式会增加流量消耗，也可能拖慢国内网站 |
-| 国内网站打开变慢 | 把路由模式恢复为“自动”；该模式只代理需要代理的站点，通常更适合日常使用 |
-| 换成手机热点能用，家庭 Wi-Fi 不能用 | 先用“通用”节点，再检查家庭网络、光猫和路由器的 IPv6 或 DNS 设置 |
+| 安装程序提示“Windows 已保护你的电脑” | 确认安装包来自官方教程，点击“更多信息”→“仍要运行” |
+| 初始化失败 / 登录报 `String` 不能作 `int` 索引 | 按官方 Windows Nano 教程安装 `https_windows.crt`（`ISRG Root X1`）修复 TLS 链后重启；若仍异常可切换热点或排查后端兼容 |
+| 提示缺少 `vcruntime140.dll` | 安装官方教程提供的 Microsoft Visual C++ 运行库后重启 |
+| 提示“权限不足”或缺少 VPN 权限 | 卸载冲突软件并重启，重装 Nano 时选“为所有用户安装”，右键“以管理员身份运行” |
+| 只有浏览器能联网，Steam / Telegram / 模拟器不行 | 在设置将连接模式切为“虚拟网卡”（需管理员权限），重连生效 |
+| 部分网站打不开 / 国内网站变慢 | 网站打不开时将路由切为“全局”；日常建议恢复“自动”分流模式 |
+| 手机热点能用，家庭 Wi-Fi 不能用 | 先切回“通用”节点，再排查家庭路由器/光猫的 IPv6 与 DNS 设置 |
 
 [打开 Pages 上的完整排查步骤](https://nanocloud-release.github.io/NanoCloud/#troubleshooting)
 
 <details>
-<summary><strong>无法登录官方客户端的解决方法</strong></summary>
+<summary><strong>展开：Windows 登录报错解决方法 &amp; 为什么安装 ISRG Root X1 不会让机场解密你的 HTTPS 流量</strong></summary>
 
 ![Nano Windows 客户端登录时出现 String 不能作为 int 索引的错误](assets/nano-login-string-index-error.png)
 
-Windows 版 Nano 登录时如果出现下面的错误，客户端可能没有成功建立完整的 HTTPS 信任链：
+Windows 版 Nano 登录出现如下提示，常见原因是系统根证书库缺少信任链导致 HTTPS 请求未返回预期结构：
 
 ```text
 登录失败：type 'String' is not a subtype of type 'int' of 'index'
 ```
 
-按照 [NanoCloud 官方使用文档](https://edu.yuque.men/app/knowledge) 中的 Windows Nano 教程安装 `https_windows.crt` 后，Windows 可以使用其中的 `ISRG Root X1` 公钥验证 Nano 登录服务器的证书链。证书和公钥用来验证对方身份并建立受信任的 HTTPS 连接。连接成功后，客户端才能访问登录接口。
+按 [NanoCloud 官方使用文档](https://edu.yuque.men/app/knowledge) 安装 `https_windows.crt` 后，Windows 会把 `ISRG Root X1` 公钥写入受信任的根证书库，用于验证 Let's Encrypt 签发的服务器证书。
 
-<details>
-<summary><strong>查看完整的 HTTPS 证书验证流程</strong></summary>
+### 完整的 HTTPS 证书验证流程
 
 ```mermaid
 sequenceDiagram
@@ -245,51 +196,28 @@ sequenceDiagram
     end
 ```
 
-</details>
+### 为什么安装 `ISRG Root X1` 不会具备 MITM 解密能力？
 
-## 为什么安装 ISRG Root X1 不会让 NanoCloud 具备 HTTPS 解密或 MITM 能力
-
-### 核心原因
-ISRG Root X1 是由公开可信机构（Internet Security Research Group）发布的根证书。
-
-NanoCloud **不持有该证书对应的私钥**，因此无法伪造或签发任何能通过 Windows 验证的 HTTPS 证书。
-
-该证书文件本身只包含**公开信息和公钥**，任何人都可以下载。真正用于签发网站证书的是 ISRG 的根 CA 私钥，由机构严格保管，不会随证书文件分发，也不会因用户安装证书而泄露给 NanoCloud。
-
-安装 ISRG Root X1 只会把 Let's Encrypt 的根证书加入 Windows 信任库，让系统验证该体系签发的网站证书是否真实有效。
-
-### HTTPS 连接时发生了什么
-
-当浏览器访问 HTTPS 网站时：
-1. 网站发回自己的 HTTPS 证书。
-2. Windows 使用已安装的 `ISRG Root X1` 公钥检查证书链、域名和有效期。
-3. 验证通过后，浏览器与网站协商临时会话密钥，并建立 TLS 加密连接。
-4. 后续数据全部加密传输。
-
-**根证书的作用只是“验证身份”**，确保你连接的是正确的网站，而不是中间人。
-
-因此，在没有额外解密机制的情况下：
-- 浏览器 ↔ 真实网站之间建立加密连接
-- NanoCloud 只能转发加密流量
-- 可见信息仅包括：连接时间、流量大小、目标 IP 等
-- 无法读取 HTTPS 内容
-
-### 与抓包工具根证书的区别
-
-Burp Suite、Charles、Fiddler、mitmproxy 等工具的做法不同：
-
-- 它们自建 CA 证书 + 私钥
-- 用户将该 CA 安装进系统信任库
-- 工具即可用自己的私钥动态签发“伪造证书”
-- 从而在中间解密 HTTPS 流量，实现 MITM
-
-`ISRG Root X1` 的情况不同。NanoCloud 没有对应私钥，仅安装这张公开根证书，无法让它伪造 `google.com`、银行网站或其他网站的证书，也无法据此解密 HTTPS 内容。
-
-下载后请核对证书名称和指纹，确认它确实是 ISRG Root X1。
+1. **只含公钥、没有私钥**：`ISRG Root X1` 是 Internet Security Research Group 发布的全球公开根证书，NanoCloud 不持有私钥，无法签发或伪造任何网站证书（更不会因此获得读取银行、Google 等网站 HTTPS 明文或解密订阅内容的能力）。
+2. **TLS 端到端加密不受影响**：安装后只是让 Windows 认可官方服务器身份；浏览器访问目标 HTTPS 网站时依然与目标站点端到端协商临时会话密钥，代理方仅能看到目标域名/IP（无 ESNI 时）、连接时长与流量大小，无法读取 HTTPS 载荷。
+3. **与 Charles / Fiddler / mitmproxy 根证书的本质区别**：抓包工具的证书是由工具在本机**自建 CA + 私钥**并手动信任的，才能动态签发伪造证书实施 MITM；`ISRG Root X1` 无对应私钥，安装后请核对证书名称和指纹确认为官方公钥即可。
 
 </details>
 
-## 需求分析
+## 深入参考（安全、成本与网络观察）
+
+<details>
+<summary><strong>展开：传输数据安全性、校园网场景与机场可见范围</strong></summary>
+
+所有现行节点（VLESS/WS+TLS、TUIC、Hysteria2）均需进行 TLS 证书验证（`mieru` 另有独立传输封装），不易在公网链路被中间人（MITM）篡改，浏览 HTTPS 内容不会被机场或运营商解密。
+
+- **机场主理论上可见的信息**（不限于 NanoCloud）：除非目标站启用 ECH/ESNI 且 DNS 不经节点解析，否则节点服务器负责路由转发，仍可观测到目标域名（SNI）/IP、连接时间与流量大小，以及未加密的纯明文 `http://` 请求。
+- **安装学校自签证书才能上网的校园网用户**：直连时校园网网关具备解密学校证书链下 HTTPS 流量的能力；开启代理后，代理外层使用固定公开证书握手，校园网虽可观测 DNS 或首跳节点 IP，但无法解开代理隧道内部流量。
+
+</details>
+
+<details>
+<summary><strong>展开：按需求选节点与晚高峰实测要点</strong></summary>
 
 | 主要需求 | 优先检查 | 误区 |
 | --- | --- | --- |
@@ -300,18 +228,15 @@ Burp Suite、Charles、Fiddler、mitmproxy 等工具的做法不同：
 | 大流量和高速 | 流量、倍率、带宽、设备数 | 低价大流量可能伴随限速或无售后。节点总数多不代表出口真的更多，名字相近的节点也可能只是同一台 VPS 的多个入口 |
 | IP 质量 | ASN、共享人数、历史滥用、地区一致性和稳定性 | 风险评分不能代表全部质量，建议同时查看 [IP.Net.Coffee](https://ip.net.coffee/)、[IPPure](https://ippure.com/)、[IPLark](https://iplark.com/) 和 [MeowVPS](https://meowvps.com/tools/ip-check/) |
 
+\* 找到长期好用的高风控节点并不轻松，热门节点共享人数也会波动；需要 Pro 等高敏感模型时可另购商业宽带/ISP 节点作为链式代理落地。  
+\*\* 电信晚高峰是否稳定取决于具体入口与地区实测（历史实测中陕西、浙江电信晚高峰对网页、流媒体和 ChatGPT 长对话可用），联通与移动体验请结合 2 天试用实测。
 
-\* 找到长期好用的节点并不轻松，热门节点的共享人数也会变化。需要 Pro 等高级模型时，可以另购或共享 ISP 节点，再按下方的链式代理说明配置。
-
-\*\* 电信线路是否稳定与具体入口有关，不能只看 CN2 标签。联通和移动的体验也要按本地运营商实测。
-
-目前记录的实测环境是中国电信晚高峰，网页、流媒体和 ChatGPT 长对话都能稳定使用，陕西、浙江电信已知稳定。换了地区或运营商，结果可能不同，2 天试用正好可以自己跑一遍。
-
+</details>
 
 <details>
-<summary><strong>展开 2026 年网络观察与五地证据</strong></summary>
+<summary><strong>展开：2026 年网络观察与五地省级证据</strong></summary>
 
-## 2026 年网络观察：国内 IDC 中转封锁加重，用户体验下滑
+### 2026 年网络观察：国内 IDC 中转封锁加重，用户体验下滑
 
 这段时间的变化主要集中在国内中转被清退、节点域名被污染、境外 IP 被封和机场更换协议。对普通用户来说，最直接的表现就是节点突然变红、频繁超时、更新订阅后仍无法连接，或者同一家机场今天能用、几天后又要换线路。
 
@@ -347,11 +272,10 @@ Burp Suite、Charles、Fiddler、mitmproxy 等工具的做法不同：
 
 这里的 `A` 表示有地点、网络、方法、对照和开放数据的直接测量，`B` 表示项目或部署材料，`U` 表示没有找到可比公开数据。部署记录可以证明某地存在相关系统或项目，不能直接换算成协议失败率、覆盖范围或“省墙强度”。
 
-这些记录说明，换协议或改用 IPv6 可能暂时改善特定线路，但不能保证长期可用。测试时应分别检查 IPv4、IPv6、直连和中转节点，并确认客户端是否支持当前协议。依赖代理完成工作时，还需要准备不同入口或不同技术路线的备用服务。
-
 </details>
 
-## 与自建成本比较
+<details>
+<summary><strong>展开：与自建成本比较及链式代理（mihomo-landing-isp-chains）配置说明</strong></summary>
 
 按 2026 年 7 月 13 日参考汇率 `1 USD = 6.7776 CNY`：
 
@@ -360,15 +284,12 @@ Burp Suite、Charles、Fiddler、mitmproxy 等工具的做法不同：
 | 方案 | 公开基础成本 | 得到什么 | 主要代价 |
 | --- | ---: | --- | --- |
 | NanoCloud | ¥2–20/月 | 多地区节点、100–650G/月、2–10 台设备同时在线、低维护 | 共享出口，不是固定或独享 IP |
-| NanoCloud + $2.5 商业宽带 IP 落地 | ¥17.94–36.94/月 | 机场负责传输，$2.5/月的商业宽带 IP 提供落地 | 链式代理会增加延迟，配置方法见[链式代理配置说明](#使用专用-skill-配置链式代理) |
+| NanoCloud + $2.5 商业宽带 IP 落地 | ¥17.94–36.94/月 | 机场负责传输，$2.5/月的商业宽带 IP 提供落地 | 链式代理会增加延迟，配置方法见下方 skill 说明 |
 | 单台主流 VPS 自建 | 约 ¥33.89–40.67/月 | 独立实例、单地区、约 1TB 流量 | 自己维护；IP 或线路被封后要自己维护，维护量很高 |
 | 两台 $5 VPS 自建中转 | 约 ¥67.78/月 | 入口和落地分离 | 维护量很高 |
 | IPLC / IEPL 专线或中转 | 不确定，通常高昂 | 高速、稳定 | 价格通常是直连机场的 5 倍 |
 
 <!-- markdownlint-enable MD013 -->
-
-<details>
-<summary><strong>展开链式代理配置说明</strong></summary>
 
 ### 使用专用 skill 配置链式代理
 
@@ -393,20 +314,14 @@ Burp Suite、Charles、Fiddler、mitmproxy 等工具的做法不同：
 
 官方文档和 Mihomo 实现会更新。每次处理版本敏感配置时，skill 都会重新核对官方资料并修正旧写法。配置完成后仍应检查出口 IP、DNS 泄漏、IPv4/IPv6、延迟、晚高峰稳定性和实际代理请求。
 
-自建适合需要固定出口、控制权和账号环境一致性的用户。机场适合低预算、大流量、多地区和不想维护服务器的用户。需要 AI 独立出口、又重视传输质量时，可以让机场节点做入口，再接 VPS 或商业宽带 IP 落地，成本就是订阅费加落地 IP 费用。
-
 </details>
 
 <details>
-<summary><strong>展开来源与更新记录</strong></summary>
+<summary><strong>展开：来源与更新记录</strong></summary>
 
-## 来源与更新
-
-- 套餐与节点状态：[官方购买页](https://edu.yuque.men/app/plan)、[节点状态](https://edu.yuque.men/app/node)及[常见问题解答](https://edu.yuque.men/app/knowledge/15?lang=zh-CN)，于 2026 年 11 月 30 日通过 Edge 核对；客户端导入数量保留库中历史记录，未重新导入核验。
-- 每日签到规则：2026 年 12 月 2 日按官方签到页面实测核对（7 天一轮循环累加，30 天全勤累计 98.5G，每日 24:00 刷新，中断重置第 1 天）。
-- [AWS Lightsail Pricing](https://aws.amazon.com/lightsail/pricing/)
-- [DigitalOcean Droplet Pricing](https://www.digitalocean.com/pricing/droplets)
-- [Vultr Plans API](https://api.vultr.com/v2/plans?type=vc2&per_page=100)
-- [Akamai Cloud Linode Types API](https://api.linode.com/v4/linode/types?page_size=100)
+- **2026-12-02 实测更新**：核对[节点状态页](https://edu.yuque.men/app/node)与 `/user/server/fetch` 共 **90** 条节点（58 在线 / 32 离线）；验证多 UA 订阅下发上限（Clash Verge / Mihomo 明文 67/90，sing-box / Nextin 51/90，v2rayN 50/90）；实测 Nano Windows 官方客户端（`1.0.10+1` / `2.0.1+2`）内置内核为 **`sing-box`**（非 Mihomo），并确认官方端通过应用层加密 Base64 下发节点、公开 `ISRG Root X1` 证书仅负责 TLS 握手。
+- **2026-12-02 每日签到核对**：按官方签到页面实测核对（7 天一轮循环累加，30 天全勤累计 98.5G，每日 24:00 刷新，中断重置第 1 天）。
+- **2026-11-30 控制台核对**：[官方购买页](https://edu.yuque.men/app/plan)、[节点状态](https://edu.yuque.men/app/node)及[常见问题解答](https://edu.yuque.men/app/knowledge/15?lang=zh-CN)。
+- 自建参考报价：[AWS Lightsail Pricing](https://aws.amazon.com/lightsail/pricing/) · [DigitalOcean Droplet Pricing](https://www.digitalocean.com/pricing/droplets) · [Vultr Plans API](https://api.vultr.com/v2/plans?type=vc2&per_page=100) · [Akamai Cloud Linode Types API](https://api.linode.com/v4/linode/types?page_size=100)。
 
 </details>
