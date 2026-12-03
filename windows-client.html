@@ -47,7 +47,7 @@
         <aside class="marketing-detail-panel marketing-client-panel" aria-label="客户端信息摘要">
           <p class="marketing-eyebrow">客户端选择</p>
           <strong>配置省事，或保留自定义空间</strong>
-          <div class="marketing-detail-list"><div><b>官方客户端</b><span>Android · Windows · macOS（sing-box 内核）</span></div><div><b>开源 / 第三方客户端</b><span>Clash Verge · FlClash · Hiddify · v2rayN · sing-box · Nextin</span></div><div><b>本地转换</b><span>Sub2Clash</span></div></div>
+          <div class="marketing-detail-list"><div><b>官方客户端</b><span>Android · Windows · macOS（sing-box 内核）</span></div><div><b>开源 / 第三方客户端</b><span>Clash Verge · FlClash · Hiddify · v2rayN · sing-box</span></div><div><b>苹果设备推荐</b><span>Nextin（iOS / macOS / tvOS · mihomo 内核）</span></div></div>
         </aside>
       </div>
     </section>
@@ -62,18 +62,19 @@
     <section class="marketing-section marketing-client-choice">
       <div class="marketing-shell">
         <div class="marketing-section-intro"><p class="marketing-eyebrow">需求匹配</p><h2 id="topic-1">客户端选择</h2><p>需求最重要。先看是否需要链式代理、自定义分流，或者只是希望快速导入节点。</p></div>
-        <div class="marketing-choice-grid"><article><span>01</span><h3>官方客户端</h3><p>内置 sing-box 内核，零配置上手并可解析加密下发的全部节点（如隐藏 VLESS）。开源端节点不够用时优先选官方端。</p><div class="marketing-choice-meta">Android · Windows · macOS（sing-box）</div></article><article><span>02</span><h3>开源 / 第三方客户端</h3><p>支持链式代理与自定义分流：Clash Verge / Mihomo 桌面明文最高 67/90；FlClash / Hiddify / sing-box / Nextin 为 51/90；v2rayN 默认 50/90。</p><div class="marketing-choice-meta">Clash Verge · FlClash · Hiddify · v2rayN · Nextin</div></article><article><span>03</span><h3>本地转换</h3><p>熟悉 Clash 配置时，可尝试 Sub2Clash 解析后再导入；随官方加密保护升级可能失效，仅作折中方案。</p><div class="marketing-choice-meta">Sub2Clash</div></article></div>
+        <div class="marketing-choice-grid"><article><span>01</span><h3>官方客户端</h3><p>内置 sing-box 内核，零配置上手并可解析加密下发的全部节点（如隐藏 VLESS），日常与特殊时期均更稳更快。</p><div class="marketing-choice-meta">Android · Windows · macOS（sing-box）</div></article><article><span>02</span><h3>开源 / 第三方客户端</h3><p>支持链式代理与自定义分流：Clash Verge / Mihomo 桌面明文最高 67/90；FlClash / Hiddify / sing-box 为 51/90；v2rayN 默认 50/90。</p><div class="marketing-choice-meta">Clash Verge · FlClash · Hiddify · v2rayN · sing-box</div></article><article><span>03</span><h3>苹果设备推荐</h3><p>Nextin 采用 mihomo 内核，支持站点识别码一键导入，日常免复杂配置；默认 51/90，自定义 <code>mihomo/1.19+</code> UA 可补齐 mieru。</p><div class="marketing-choice-meta">iOS / macOS / tvOS · Nextin</div></article></div>
         <details class="client-compare-details">
           <summary>展开客户端详细对比（内核、平台与 2026-12-02 实测拉取节点数）</summary>
+          <img src="assets/nanocloud-node-status.svg" alt="2026-12-02 节点状态与多客户端实测数据面板" style="width:100%;height:auto;border-radius:12px;margin-top:14px;" loading="lazy" decoding="async">
           <div class="client-compare-wrap">
             <table class="client-compare-table">
               <thead><tr><th>客户端</th><th>底层内核</th><th>支持平台</th><th>实测节点数</th><th>协议与特性</th><th>局限与注意点</th></tr></thead>
               <tbody>
-                <tr><td><strong>Nano 官方端 (2.0.1+2)</strong></td><td>sing-box (1.14.x)</td><td>Win / macOS / Android</td><td>完整（加密下发）</td><td>解析全部协议含隐藏 VLESS，零配置上手</td><td>无链式代理与自定义规则；Win 登录需装 ISRG Root X1</td></tr>
-                <tr><td><strong>Clash Verge Rev / Mihomo</strong></td><td>mihomo</td><td>Win / macOS / Linux</td><td>67 / 90（开源最高）</td><td>TUIC(26) + mieru(16) + hy2(3) + VLESS/WS(22)；完整 dialer-proxy</td><td>缺少官方端加密下发的 23 条 VLESS</td></tr>
-                <tr><td><strong>FlClash / Hiddify / sing-box</strong></td><td>mihomo 或 sing-box</td><td>全平台</td><td>51 / 90</td><td>TUIC(26) + hy2(3) + VLESS/WS(22)，轻量化多端</td><td>默认 UA 缺 mieru（FlClash 改 clash-verge UA 可补齐至 67）</td></tr>
-                <tr><td><strong>v2rayN</strong></td><td>xray / sing-box / mihomo</td><td>Win / macOS / Linux</td><td>50 / 90</td><td>默认 URI 拿 TUIC(26) + hy2(2) + VLESS/WS(22)</td><td>默认不含 mieru；切 Clash UA 可拿满 67 条明文</td></tr>
-                <tr><td><strong>Nextin（苹果推荐）</strong></td><td>mihomo（闭源）</td><td>iOS / macOS / tvOS</td><td>51 / 90</td><td>支持站点识别码一键导入，苹果端兼容省心</td><td>默认 UA 缺 mieru，需自定义带 mihomo/1.19+ 的 Node UA 补齐</td></tr>
+                <tr><td><strong><a rel="sponsored nofollow" href="https://airport.trade/nanocloud/official">Nano 官方端 (2.0.1+2)</a></strong></td><td>sing-box (1.14.x)</td><td>Win / macOS / Android</td><td>完整（加密下发）</td><td>解析全部协议含隐藏 VLESS，日常/特殊时期更稳更快，零配置</td><td>无链式代理与自定义规则；仅旧版/精简 Win10 登录报错时需补装 ISRG Root X1</td></tr>
+                <tr><td><strong><a href="https://github.com/clash-verge-rev/clash-verge-rev/releases">Clash Verge Rev</a> / Mihomo</strong></td><td>mihomo</td><td>Win / macOS / Linux</td><td>67 / 90（开源最高）</td><td>TUIC(26) + mieru(16) + hy2(3) + VLESS/WS(22)；完整 dialer-proxy</td><td>缺少官方端加密下发的 23 条 VLESS</td></tr>
+                <tr><td><strong><a href="https://github.com/chen08209/FlClash/releases">FlClash</a> / <a href="https://github.com/hiddify/hiddify-app/releases">Hiddify</a> / <a href="https://github.com/SagerNet/sing-box/releases">sing-box</a></strong></td><td>mihomo 或 sing-box</td><td>全平台</td><td>51 / 90</td><td>TUIC(26) + hy2(3) + VLESS/WS(22)，轻量化多端</td><td>默认 UA 缺 mieru（FlClash 改 clash-verge UA 可补齐至 67）</td></tr>
+                <tr><td><strong><a href="https://github.com/2dust/v2rayN/releases">v2rayN</a></strong></td><td>xray / sing-box / mihomo</td><td>Win / macOS / Linux</td><td>50 / 90</td><td>默认 URI 拿 TUIC(26) + hy2(2) + VLESS/WS(22)</td><td>默认不含 mieru；切 Clash UA 可拿满 67 条明文</td></tr>
+                <tr><td><strong><a href="https://apps.apple.com/search?term=Nextin">Nextin</a>（苹果推荐）</strong></td><td>mihomo（闭源）</td><td>iOS / macOS / tvOS</td><td>51 / 90</td><td>支持站点识别码一键导入，苹果端兼容省心</td><td>默认 UA 缺 mieru，需自定义带 mihomo/1.19+ 的 Node UA 补齐</td></tr>
               </tbody>
             </table>
           </div>
@@ -97,7 +98,7 @@
     </section>
 
     <section class="marketing-safety marketing-certificate-section">
-      <div class="marketing-shell marketing-safety-grid"><div><p class="marketing-eyebrow">证书边界</p><h2 id="topic-3"><code>https_windows.crt</code> 证书</h2></div><div><p>该证书为公开的 ISRG Root X1 根证书公钥，仅用于修复 Windows 端的 HTTPS 登录握手信任链；公开根证书不等于抓包证书，不持有私钥，也不会用于解密加密 Base64 订阅载荷（订阅由官方客户端程序本体解密）。</p><p class="marketing-privacy"><strong>安装后仍报错：</strong>记录 Windows 版本、客户端版本、错误原文和发生步骤，再做网络交叉测试。</p><a class="marketing-text-link" href="https://t.me/NanoCloudWiki">查看 Windows 教程 <span>↗</span></a></div></div>
+      <div class="marketing-shell marketing-safety-grid"><div><p class="marketing-eyebrow">证书与传输安全</p><h2 id="topic-3"><code>https_windows.crt</code> 证书</h2></div><div><p>现代已更新的 Windows 10/11 通常已内置 <code>ISRG Root X1</code> 公开根证书，新版官方端（2.0.1+2）一般可直接登录；仅在旧版或精简 Win10 登录报初始化失败或 <code>String</code> 索引错误时，才需按使用文档补装 <code>https_windows.crt</code>（注：新版在纯净系统下的免装情况待进一步实测复核）。该证书仅含公钥、不持有私钥，与抓包自签 CA 不同，不会用于解密 HTTPS 载荷或 Base64 订阅；此外 NanoCloud 节点（<code>VLESS/WS+TLS</code>、<code>TUIC</code>、<code>Hysteria2</code>）均强制启用 TLS 证书校验，<code>mieru</code> 另有独立加密封装，HTTPS 内容不会被运营商或机场解密。</p><p class="marketing-privacy"><strong>安装后仍报错：</strong>记录 Windows 版本、客户端版本、错误原文和发生步骤，再做网络交叉测试。</p><a class="marketing-text-link" href="https://t.me/NanoCloudWiki">查看 Windows 教程 <span>↗</span></a></div></div>
     </section>
 
     <section class="marketing-section marketing-install-section">
