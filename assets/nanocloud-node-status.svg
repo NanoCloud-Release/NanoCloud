@@ -1,0 +1,99 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 330" width="960" height="330" role="img" aria-labelledby="title desc">
+  <title id="title">2026-12-02 NanoCloud 节点与多客户端实测数据面板</title>
+  <desc id="desc">基于射手座账号控制台与多 UA 订阅实测：共 90 条节点（58 在线 / 32 离线），涵盖 VLESS 45、TUIC 26、mieru 16、hysteria 3；Clash Verge 实测拉取 67/90，FlClash/Hiddify/sing-box/Nextin 51/90，v2rayN 50/90。</desc>
+  <defs>
+    <style>
+      .font { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", sans-serif; }
+      .h1 { font-size: 19px; font-weight: 700; fill: #1f2328; }
+      .sub { font-size: 12.5px; font-weight: 400; fill: #59636e; }
+      .panel { fill: #ffffff; stroke: #d0d7de; stroke-width: 1.2; }
+      .panel-title { font-size: 14.5px; font-weight: 700; fill: #1f2328; }
+      .label { font-size: 12.5px; font-weight: 500; fill: #1f2328; }
+      .val { font-size: 12px; font-weight: 700; fill: #424a53; }
+      .kpi-num { font-size: 20px; font-weight: 700; }
+      .kpi-lbl { font-size: 11px; font-weight: 600; fill: #59636e; }
+      .note { font-size: 11px; fill: #59636e; }
+    </style>
+  </defs>
+
+  <!-- Outer container -->
+  <rect x="1" y="1" width="958" height="328" rx="14" fill="#f6f8fa" stroke="#d0d7de" stroke-width="1.5"/>
+
+  <!-- Header -->
+  <text x="28" y="34" class="font h1">2026-12-02 节点状态与多客户端实测数据面板</text>
+  <text x="28" y="54" class="font sub">数据口径：射手座账号控制台 /user/server/fetch（共 90 条）与多 UA 订阅实际下发对比</text>
+  <rect x="812" y="20" width="120" height="26" rx="13" fill="#dafbe1" stroke="#4ac26b" stroke-width="1"/>
+  <text x="872" y="37" text-anchor="middle" class="font" font-size="11" font-weight="700" fill="#1a7f37">2026-12-02 实测</text>
+
+  <!-- Left Panel: Node Status & Protocol Distribution -->
+  <rect x="28" y="72" width="436" height="236" rx="10" class="panel"/>
+  <text x="46" y="98" class="font panel-title">节点在线状态与协议分布（共 90 条）</text>
+
+  <!-- KPI Row -->
+  <rect x="46" y="112" width="124" height="48" rx="8" fill="#f6f8fa" stroke="#d0d7de"/>
+  <text x="108" y="134" text-anchor="middle" class="font kpi-num" fill="#1f2328">90</text>
+  <text x="108" y="151" text-anchor="middle" class="font kpi-lbl">总节点记录</text>
+
+  <rect x="182" y="112" width="132" height="48" rx="8" fill="#dafbe1" stroke="#82e59b"/>
+  <text x="248" y="134" text-anchor="middle" class="font kpi-num" fill="#1a7f37">58</text>
+  <text x="248" y="151" text-anchor="middle" class="font kpi-lbl">在线 (64.4%)</text>
+
+  <rect x="326" y="112" width="120" height="48" rx="8" fill="#ffebe9" stroke="#ffaba8"/>
+  <text x="386" y="134" text-anchor="middle" class="font kpi-num" fill="#cf222e">32</text>
+  <text x="386" y="151" text-anchor="middle" class="font kpi-lbl">离线 (35.6%)</text>
+
+  <!-- Protocol Bars (max width 220 for 90) -->
+  <text x="46" y="188" class="font label">VLESS</text>
+  <rect x="128" y="176" width="220" height="14" rx="7" fill="#eaeef2"/>
+  <rect x="128" y="176" width="110" height="14" rx="7" fill="#0969da"/>
+  <text x="358" y="188" class="font val">45 条 (50.0%)</text>
+
+  <text x="46" y="218" class="font label">TUIC</text>
+  <rect x="128" y="206" width="220" height="14" rx="7" fill="#eaeef2"/>
+  <rect x="128" y="206" width="64" height="14" rx="7" fill="#8250df"/>
+  <text x="358" y="218" class="font val">26 条 (28.9%)</text>
+
+  <text x="46" y="248" class="font label">mieru</text>
+  <rect x="128" y="236" width="220" height="14" rx="7" fill="#eaeef2"/>
+  <rect x="128" y="236" width="39" height="14" rx="7" fill="#1a7f37"/>
+  <text x="358" y="248" class="font val">16 条 (17.8%)</text>
+
+  <text x="46" y="278" class="font label">hysteria</text>
+  <rect x="128" y="266" width="220" height="14" rx="7" fill="#eaeef2"/>
+  <rect x="128" y="266" width="9" height="14" rx="7" fill="#bf8700"/>
+  <text x="358" y="278" class="font val">3 条 (3.3%)</text>
+
+  <text x="46" y="299" class="font note">注：官方端含全部隐藏 VLESS 加密节点；部分开源 UA 会过滤 mieru 与部分 VLESS。</text>
+
+  <!-- Right Panel: Client Pull Comparison -->
+  <rect x="484" y="72" width="448" height="236" rx="10" class="panel"/>
+  <text x="502" y="98" class="font panel-title">各客户端实测可拉取节点数对比（/ 90）</text>
+
+  <!-- Max bar width 190 for 90 -->
+  <text x="502" y="132" class="font label">Nano 官方端 (sing-box)</text>
+  <rect x="668" y="120" width="175" height="15" rx="7.5" fill="#eaeef2"/>
+  <rect x="668" y="120" width="171" height="15" rx="7.5" fill="#1a7f37"/>
+  <text x="852" y="132" class="font val" fill="#1a7f37">全量 (~88)</text>
+
+  <text x="502" y="168" class="font label">Clash Verge / Mihomo</text>
+  <rect x="668" y="156" width="175" height="15" rx="7.5" fill="#eaeef2"/>
+  <rect x="668" y="156" width="130" height="15" rx="7.5" fill="#0969da"/>
+  <text x="852" y="168" class="font val">67 / 90</text>
+
+  <text x="502" y="204" class="font label">FlClash / Hiddify / sing-box</text>
+  <rect x="668" y="192" width="175" height="15" rx="7.5" fill="#eaeef2"/>
+  <rect x="668" y="192" width="99" height="15" rx="7.5" fill="#54aeff"/>
+  <text x="852" y="204" class="font val">51 / 90</text>
+
+  <text x="502" y="240" class="font label">Nextin (苹果 mihomo)</text>
+  <rect x="668" y="228" width="175" height="15" rx="7.5" fill="#eaeef2"/>
+  <rect x="668" y="228" width="99" height="15" rx="7.5" fill="#8250df"/>
+  <text x="852" y="240" class="font val">51 / 90*</text>
+
+  <text x="502" y="276" class="font label">v2rayN (默认 URI)</text>
+  <rect x="668" y="264" width="175" height="15" rx="7.5" fill="#eaeef2"/>
+  <rect x="668" y="264" width="97" height="15" rx="7.5" fill="#6e7781"/>
+  <text x="852" y="276" class="font val">50 / 90*</text>
+
+  <text x="502" y="299" class="font note">*FlClash / Nextin / v2rayN 改用 Clash / mihomo 1.19+ UA 后，明文均可同步拉满 67 条。</text>
+</svg>
