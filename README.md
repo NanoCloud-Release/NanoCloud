@@ -133,7 +133,7 @@ NanoCloud 目前套餐月付 **¥2–¥20**，四档提供 **100–650 GB** 流�
 
 | 观测日期 | 在线 / 总数 | 协议分布 | 关键变化 |
 | --- | ---: | --- | --- |
-| **2026-12-27** | **94 / 96** | `VLESS`(47) · `TUIC`(28) · `mieru`(18) · `hysteria`(3) | 控制台在线率 97.92%；Clash Verge/Mihomo 71/96，FlClash/Hiddify/sing-box 53/96，v2rayN 52/96（自动实况更新） |
+| **2026-12-27** | **88 / 96** | `VLESS`(47) · `TUIC`(28) · `mieru`(18) · `hysteria`(3) | 控制台在线率 91.67%；Clash Verge/Mihomo 71/96，FlClash/Hiddify/sing-box 53/96，v2rayN 52/96（自动实况更新） |
 | **2026-12-18** | **88 / 96** | `VLESS`(47) · `TUIC`(28) · `mieru`(18) · `hysteria`(3) | 控制台节点状态，悉尼时间 12:00 时段，在线率 91.67% |
 | **2026-12-14** | **86 / 90** | `VLESS`(45) · `TUIC`(26) · `mieru`(16) · `hysteria`(3) | 控制台节点状态，在线率 95.56% |
 | **2026-12-02** | **58 / 90** | `VLESS`(45) · `TUIC`(26) · `mieru`(16) · `hysteria`(3) | Clash Verge 67/90，FlClash/Hiddify/sing-box/Nextin 51/90，v2rayN 50/90；确认官方端内置 `sing-box` 并用应用层加密 Base64 下发 |
