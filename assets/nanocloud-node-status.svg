@@ -63,7 +63,7 @@
   <rect x="128" y="266" width="7" height="14" rx="7" fill="#bf8700"/>
   <text x="358" y="278" class="font val">3 条 (3.1%)</text>
 
-  <text x="46" y="299" class="font note">标签分组：射手座 84 · 白羊座 10 · 无标签 2 · 倍率 2x（其余无独立标签）</text>
+  <text x="46" y="299" class="font note">显示标签：射手座 84 · 白羊座 10 · 无标签 2 · 倍率 2x（仅标注字段，非各档可用总数）</text>
 
   <!-- Right Panel: Client Pull Comparison -->
   <rect x="484" y="72" width="448" height="236" rx="10" class="panel"/>
