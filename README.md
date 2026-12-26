@@ -114,16 +114,16 @@ NanoCloud 目前套餐月付 **¥2–¥20**，四档提供 **100–650 GB** 流�
 - **链式代理 / 自定义分流** → **[Clash Verge Rev](https://github.com/clash-verge-rev/clash-verge-rev/releases)** 等开源端：开源明文节点最全，支持 `dialer-proxy` 链式落地。
 - **苹果设备（iOS / macOS）** → 推荐 **[Nextin](https://apps.apple.com/search?term=Nextin)**（`mihomo` 核心，支持站点识别码免配置导入）。
 
-![2026-12-02 节点状态与多客户端实测数据面板](assets/nanocloud-node-status.svg)
+![2026-12-27 节点状态与多客户端实测数据面板](assets/nanocloud-node-status.svg)
 
-### 主流客户端横评对比（基于 2026-12-02 射手座实测）
+### 主流客户端横评对比（基于 2026-12-27 射手座实测）
 
 | 客户端 | 内核与平台 | 实测节点 | 核心优势 | 注意事项 |
 | --- | --- | ---: | --- | --- |
 | **[Nano 官方客户端 (2.0.1+2)](https://airport.trade/nanocloud/official)** | `sing-box` · Win / macOS / Android | **全量 (~88)** | 解密隐藏 `VLESS`，日常/特殊时期更稳更快，零配置 | 无链式代理与自定义规则 |
-| **[Clash Verge Rev](https://github.com/clash-verge-rev/clash-verge-rev/releases)** | `mihomo` · Win / macOS / Linux | **67 / 90** | 开源拉取最全（含 `mieru`），支持 `dialer-proxy` 链式落地 | 缺官方端 23 条加密 `VLESS` |
-| **[FlClash](https://github.com/chen08209/FlClash/releases)** / **[Hiddify](https://github.com/hiddify/hiddify-app/releases)** / **[sing-box](https://github.com/SagerNet/sing-box/releases)** | `mihomo` / `sing-box` · 全平台 | **51 / 90** | 轻量跨平台同步 | 默认 UA 缺 `mieru`（改 `clash-verge` UA 可满 67） |
-| **[v2rayN](https://github.com/2dust/v2rayN/releases)** | 三内核 · Win / macOS / Linux | **50 / 90** | 兼容 `xray` / `sing-box` / `mihomo` 调试 | 默认缺 `mieru`（切 Clash UA 可满 67） |
+| **[Clash Verge Rev](https://github.com/clash-verge-rev/clash-verge-rev/releases)** | `mihomo` · Win / macOS / Linux | **71 / 96** | 开源拉取最全（含 `mieru`），支持 `dialer-proxy` 链式落地 | 缺官方端 23 条加密 `VLESS` |
+| **[FlClash](https://github.com/chen08209/FlClash/releases)** / **[Hiddify](https://github.com/hiddify/hiddify-app/releases)** / **[sing-box](https://github.com/SagerNet/sing-box/releases)** | `mihomo` / `sing-box` · 全平台 | **53 / 96** | 轻量跨平台同步 | 默认 UA 缺 `mieru`（改 `clash-verge` UA 可满 71） |
+| **[v2rayN](https://github.com/2dust/v2rayN/releases)** | 三内核 · Win / macOS / Linux | **52 / 96** | 兼容 `xray` / `sing-box` / `mihomo` 调试 | 默认缺 `mieru`（切 Clash UA 可满 71） |
 | **[Nextin](https://apps.apple.com/search?term=Nextin)** | `mihomo` · iOS / macOS / tvOS | **51 / 90** | 苹果端站点识别码一键导入 | 缺 `mieru`（自定义 `mihomo/1.19+` UA 可补齐） |
 
 <details>
@@ -133,7 +133,10 @@ NanoCloud 目前套餐月付 **¥2–¥20**，四档提供 **100–650 GB** 流�
 
 | 观测日期 | 在线 / 总数 | 协议分布 | 关键变化 |
 | --- | ---: | --- | --- |
-| **2026-12-02（最新）** | **58 / 90** | `VLESS`(45) · `TUIC`(26) · `mieru`(16) · `hysteria`(3) | Clash Verge 67/90，FlClash/Hiddify/sing-box/Nextin 51/90，v2rayN 50/90；确认官方端内置 `sing-box` 并用应用层加密 Base64 下发 |
+| **2026-12-27** | **94 / 96** | `VLESS`(47) · `TUIC`(28) · `mieru`(18) · `hysteria`(3) | 控制台在线率 97.92%；Clash Verge/Mihomo 71/96，FlClash/Hiddify/sing-box 53/96，v2rayN 52/96（自动实况更新） |
+| **2026-12-18** | **88 / 96** | `VLESS`(47) · `TUIC`(28) · `mieru`(18) · `hysteria`(3) | 控制台节点状态，悉尼时间 12:00 时段，在线率 91.67% |
+| **2026-12-14** | **86 / 90** | `VLESS`(45) · `TUIC`(26) · `mieru`(16) · `hysteria`(3) | 控制台节点状态，在线率 95.56% |
+| **2026-12-02** | **58 / 90** | `VLESS`(45) · `TUIC`(26) · `mieru`(16) · `hysteria`(3) | Clash Verge 67/90，FlClash/Hiddify/sing-box/Nextin 51/90，v2rayN 50/90；确认官方端内置 `sing-box` 并用应用层加密 Base64 下发 |
 | **2026-11-30** | **60 / 90** | `VLESS`(45) · `TUIC`(26) · `mieru`(16) · `hysteria`(3) | 控制台标签：无标签 2 · 白羊座 10 · 射手座 78 |
 
 ### 为什么不同客户端节点数不一样？
