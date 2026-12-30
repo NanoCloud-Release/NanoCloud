@@ -114,9 +114,9 @@ NanoCloud 目前套餐月付 **¥2–¥20**，四档提供 **100–650 GB** 流�
 - **链式代理 / 自定义分流** → **[Clash Verge Rev](https://github.com/clash-verge-rev/clash-verge-rev/releases)** 等开源端：开源明文节点最全，支持 `dialer-proxy` 链式落地。
 - **苹果设备（iOS / macOS）** → 推荐 **[Nextin](https://apps.apple.com/search?term=Nextin)**（`mihomo` 核心，支持站点识别码免配置导入）。
 
-![2026-12-30 节点状态与多客户端实测数据面板](assets/nanocloud-node-status.svg)
+![2026-12-31 节点状态与多客户端实测数据面板](assets/nanocloud-node-status.svg)
 
-### 主流客户端横评对比（基于 2026-12-30 射手座实测）
+### 主流客户端横评对比（基于 2026-12-31 射手座实测）
 
 | 客户端 | 内核与平台 | 实测节点 | 核心优势 | 注意事项 |
 | --- | --- | ---: | --- | --- |
@@ -133,6 +133,7 @@ NanoCloud 目前套餐月付 **¥2–¥20**，四档提供 **100–650 GB** 流�
 
 | 观测日期 | 在线 / 总数 | 协议分布 | 关键变化 |
 | --- | ---: | --- | --- |
+| **2026-12-31** | **88 / 96** | `VLESS`(47) · `TUIC`(28) · `mieru`(18) · `hysteria`(3) | 控制台在线率 91.67%；Clash Verge/Mihomo 71/96，FlClash/Hiddify/sing-box 待复测，v2rayN 52/96（自动实况更新） |
 | **2026-12-30** | **84 / 96** | `VLESS`(47) · `TUIC`(28) · `mieru`(18) · `hysteria`(3) | 控制台在线率 87.50%；Clash Verge/Mihomo 71/96，FlClash/Hiddify/sing-box 53/96，v2rayN 52/96（自动实况更新） |
 | **2026-12-29** | **88 / 96** | `VLESS`(47) · `TUIC`(28) · `mieru`(18) · `hysteria`(3) | 控制台在线率 91.67%；Clash Verge/Mihomo 71/96，FlClash/Hiddify/sing-box 53/96，v2rayN 52/96（自动实况更新） |
 | **2026-12-28** | **88 / 96** | `VLESS`(47) · `TUIC`(28) · `mieru`(18) · `hysteria`(3) | 控制台在线率 91.67%；Clash Verge/Mihomo 71/96，FlClash/Hiddify/sing-box 53/96，v2rayN 52/96（自动实况更新） |
